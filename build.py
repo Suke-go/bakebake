@@ -573,6 +573,7 @@ def page_act_detail(lang, i):
     if ACT_SLUGS[i] == 'siggraph-asia-2026-report':
         caption = '「妖怪とは何か」を紹介する、SIGGRAPH Asia 2026での発表の様子' if lang == 'ja' else 'Introducing what yōkai are during the SIGGRAPH Asia 2026 talk'
         media = f'<figure class="lead">{img(assets, image, caption, color=True)}<figcaption>{caption}</figcaption></figure>'
+        photo = slide_deck(lang, assets, 'siggraph-asia-2026-slides', 24)
     if ACT_SLUGS[i] == 'hai-2026-award':
         captions = ('HAI 2026 Best Poster Awardの表彰の様子', '受賞発表の様子') if lang == 'ja' else (
             'Receiving the Best Poster Award at HAI 2026', 'The award announcement at HAI 2026')
