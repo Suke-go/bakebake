@@ -246,32 +246,57 @@ footer{border-top:1px solid var(--hair);padding:48px 0 64px;font-size:13px;color
 .detail figure.strip img{aspect-ratio:6/1;object-fit:cover;width:100%}
 
 /* ---------- symposium (/event) ---------- */
-.ev h1{font-size:clamp(30px,4.6vw,60px);line-height:1.25;margin:14px 0 0}
-.ev h1 small{display:block;font-size:15px;color:var(--dim);margin-top:14px;letter-spacing:.02em;line-height:1.6}
-.ev .pagesub{font-size:clamp(17px,1.8vw,21px);margin:22px 0 32px}
-.ev-facts{display:grid;grid-template-columns:5em 1fr;gap:12px 24px;max-width:var(--text);margin:0;padding:22px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--hair)}
-.ev-facts dt{font-size:13px;color:var(--dim);letter-spacing:.08em;line-height:2.2}
-.ev-facts dd{margin:0}
-.ev-facts dd .dim{display:block}
-.ev-facts time{margin-right:.6em}
-.ev .blk{max-width:var(--text)}
-.ev .blk p+p{margin-top:16px}
-.ev h3{font-size:19px;font-weight:500;margin:36px 0 10px;line-height:1.5}
-.ev h3 small{font-size:14px;font-weight:400;color:var(--dim);margin-left:12px}
+.ev{padding-top:clamp(48px,6vw,96px)}
+.ev-hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,5vw,88px);align-items:end}
+.ev h1{font-size:clamp(32px,4.4vw,60px);line-height:1.3;margin:18px 0 0;letter-spacing:.02em;word-break:keep-all;overflow-wrap:anywhere;max-width:none}
+.ev-en{font-family:var(--num);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-top:16px}
+.ev-tag{font-size:clamp(17px,1.7vw,21px);line-height:1.9;margin-top:28px}
+.ev-date{border-left:1px solid var(--ink);padding:2px 0 4px clamp(20px,2.6vw,36px);font-family:var(--num);line-height:1}
+.ev-date time,.ev-date span{display:block}
+.ev-date .y{font-size:13px;letter-spacing:.24em;color:var(--dim)}
+.ev-date .d{font-size:clamp(68px,8.4vw,118px);letter-spacing:.01em;margin:12px 0 10px}
+.ev-date .w{font-size:12.5px;letter-spacing:.28em;color:var(--red)}
+.ev-date .tm{font-size:15px;letter-spacing:.08em;margin-top:16px}
+.ev-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:clamp(40px,5vw,64px) 0 0;border-top:1px solid var(--ink)}
+.ev-facts>div{padding:16px 24px 18px 0;border-bottom:1px solid var(--hair)}
+.ev-facts>div+div{padding-left:24px;border-left:1px solid var(--hair)}
+.ev-facts dt{font-size:12px;letter-spacing:.12em;color:var(--dim);margin-bottom:6px}
+.ev-facts dd{margin:0;font-size:14.5px;line-height:1.8}
+.ev-cta{margin-top:32px}
+.ev-btn{display:inline-flex;align-items:center;gap:16px;padding:14px 30px;background:var(--ink);color:#fff;border-radius:999px;font-size:15px;letter-spacing:.08em;transition:background .2s}
+.ev-btn span{transition:transform .2s}
+.ev-btn:hover{background:var(--red)}
+.ev-btn:hover span{transform:translateX(4px)}
+.ev-sec{display:grid;grid-template-columns:minmax(150px,220px) minmax(0,var(--text));gap:clamp(24px,4vw,64px);margin-top:clamp(64px,8vw,112px);padding-top:28px;border-top:1px solid var(--hair)}
+.ev-sec h2{font-size:clamp(21px,2vw,26px);line-height:1.45;font-weight:400}
+.ev-sec h2 span{display:block;font-family:var(--num);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+.ev-body p+p{margin-top:16px}
+.ev h3{font-size:18px;font-weight:500;margin:36px 0 10px;line-height:1.5}
 .ev ul{margin:12px 0 0;padding-left:1.3em}
 .ev li+li{margin-top:6px}
 .ev .note{font-size:13.5px;color:var(--dim);margin-top:14px}
+.ev .part{display:inline-block;font-family:var(--num);font-size:11.5px;color:#fff;background:var(--blue);padding:0 8px;line-height:21px;letter-spacing:.08em}
 .ev-scroll{overflow-x:auto}
-.ev-table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.7}
-.ev-table th,.ev-table td{text-align:left;vertical-align:top;padding:13px 18px 13px 0;border-bottom:1px solid var(--hair);font-weight:400}
-.ev-table thead th{font-size:13px;color:var(--dim);letter-spacing:.08em;border-bottom:1px solid var(--ink);padding-top:0}
-.ev-table td.t{white-space:nowrap;font-family:var(--num);color:var(--dim);width:9em}
-.ev-table tr.brk td{color:var(--dim);font-size:14px;padding-top:9px;padding-bottom:9px}
-.ev-table .part{display:inline-block;font-size:12px;color:#fff;background:var(--blue);padding:0 8px;line-height:21px;margin-right:10px;letter-spacing:.06em;vertical-align:2px}
-.ev-table .who{display:block;color:var(--dim);font-size:14px;margin-top:4px}
-.ev-person+.ev-person h3{margin-top:28px}
-@media(max-width:640px){.ev-facts{grid-template-columns:1fr;gap:0}.ev-facts dd{margin-bottom:12px}.ev-table td.t{width:auto}.ev-table .part{display:table;margin-bottom:4px}}
-.ev h1{word-break:keep-all;overflow-wrap:anywhere}
 .ev-gap{margin-top:24px}
+.ev-table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.7}
+.ev-table th,.ev-table td{text-align:left;vertical-align:top;padding:14px 20px 14px 0;border-bottom:1px solid var(--hair);font-weight:400}
+.ev-table thead th{font-size:12px;letter-spacing:.12em;color:var(--dim);border-bottom:1px solid var(--ink);padding-top:0}
+.ev-program{border-top:1px solid var(--ink)}
+.ev-program td.t{white-space:nowrap;font-family:var(--num);font-size:14px;letter-spacing:.04em;color:var(--dim);width:8.5em;padding-top:17px}
+.ev-program .part{margin-right:10px;vertical-align:2px}
+.ev-program .ti{font-size:16.5px}
+.ev-program .who{display:block;color:var(--dim);font-size:14px;margin-top:4px}
+.ev-program tr.brk td{color:var(--dim);font-size:13.5px;padding-top:9px;padding-bottom:9px}
 .ev-members td:first-child{white-space:nowrap}
 .ev-members td:last-child{width:32%}
+.ev-speakers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.ev-person{border-top:1px solid var(--ink);padding-top:18px}
+.ev-person h3{font-size:22px;font-weight:400;margin:14px 0 2px}
+.ev-person .aff{font-size:13.5px;color:var(--dim)}
+.ev-person p+p{margin-top:12px;font-size:14px;line-height:1.85}
+.ev-end{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:clamp(72px,9vw,128px);padding:clamp(28px,4vw,48px);background:var(--soft)}
+.ev-end p{font-size:17px;line-height:1.8}
+.ev-end time{margin-right:.6em}
+.ev-end .dim{font-size:13.5px}
+@media(max-width:900px){.ev-hero{grid-template-columns:1fr;align-items:start}.ev-facts{grid-template-columns:1fr 1fr}.ev-facts>div:nth-child(3){padding-left:0;border-left:0}.ev-sec{grid-template-columns:1fr;gap:18px}.ev-speakers{grid-template-columns:1fr}}
+@media(max-width:560px){.ev-facts{grid-template-columns:1fr}.ev-facts>div+div{padding-left:0;border-left:0}.ev-program td.t{width:auto;white-space:normal}.ev-program .part{display:table;margin-bottom:4px}}

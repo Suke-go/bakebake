@@ -653,7 +653,7 @@ EVENT_PROGRAM = [  # (time, part, title, speaker); part empty for breaks
     ("15:00〜15:10", "", "休憩", ""),
     ("15:10〜16:20", "第三部", "メディア・怪異・文化（仮題）", "原島 博 先生（東京大学名誉教授）"),
     ("16:20〜16:35", "", "閉会", ""),
-    ("16:45〜17:30", "", "懇親会", ""),
+    ("16:45〜", "", "懇親会（東京都内）", ""),
 ]
 EVENT_TALKS = [
     ("第一部　アーカイブを作る理由と、残し続ける難しさ",
@@ -669,9 +669,9 @@ EVENT_TALKS = [
      "メディアが移り変わるなかで、怪異や妖怪をはじめとする文化はどのように表現され、受け継がれてきたのか。デジタルアーカイブは、これからの文化と表現にどのような役割を果たしうるのかを伺います。", []),
 ]
 EVENT_SPEAKERS = [
-    ("姜 錫正 先生", "醍醐寺霊宝館", "第一部をご担当いただきます。醍醐寺の文化財とそのデジタル化の現場に携わっておられるお立場から、お話しいただきます。"),
-    ("山田 奨治 先生", "国際日本文化研究センター", "第二部をご担当いただきます。国際日本文化研究センターで、情報学と人文学のあいだを行き来する研究に取り組んでこられ、「怪異・妖怪伝承データベース」の制作にも携わってこられました。"),
-    ("原島 博 先生", "東京大学名誉教授", "第三部をご担当いただきます。顔学やコミュニケーション工学の研究に取り組まれ、メディアと人、文化の関係を長く見つめてこられました。"),
+    ("姜 錫正 先生", "醍醐寺霊宝館", "第一部", "第一部をご担当いただきます。醍醐寺の文化財とそのデジタル化の現場に携わっておられるお立場から、お話しいただきます。"),
+    ("山田 奨治 先生", "国際日本文化研究センター", "第二部", "第二部をご担当いただきます。国際日本文化研究センターで、情報学と人文学のあいだを行き来する研究に取り組んでこられ、「怪異・妖怪伝承データベース」の制作にも携わってこられました。"),
+    ("原島 博 先生", "東京大学名誉教授", "第三部", "第三部をご担当いただきます。顔学やコミュニケーション工学の研究に取り組まれ、メディアと人、文化の関係を長く見つめてこられました。"),
 ]
 EVENT_MEMBERS = [
     ("清水 紘輔（代表）", "筑波大学 情報学群 情報メディア創成学類", "バーチャルリアリティ、数理モデリング"),
@@ -684,91 +684,99 @@ EVENT_MEMBERS = [
 def page_event():
     """Japanese-only symposium page at /event. Kept out of the navigation and out of search engines while it is a draft."""
     rows = "".join(
-        (f'<tr><td class="t">{tm}</td><td><span class="part">{part}</span>{ti}<span class="who">{who}</span></td></tr>' if part
+        (f'<tr><td class="t">{tm}</td><td><span class="part">{part}</span><span class="ti">{ti}</span><span class="who">{who}</span></td></tr>' if part
          else f'<tr class="brk"><td class="t">{tm}</td><td>{ti}</td></tr>')
         for tm, part, ti, who in EVENT_PROGRAM)
     talks = "".join(
         f'<h3>{h}</h3><p>{p}</p>' + (f'<ul>{"".join(f"<li>{x}</li>" for x in items)}</ul>' if items else "")
         for h, p, items in EVENT_TALKS)
-    speakers = "".join(f'<div class="ev-person"><h3>{n}<small>{a}</small></h3><p>{p}</p></div>' for n, a, p in EVENT_SPEAKERS)
+    speakers = "".join(
+        f'<div class="ev-person"><span class="part">{part}</span><h3>{n}</h3><p class="aff">{a}</p><p>{p}</p></div>'
+        for n, a, part, p in EVENT_SPEAKERS)
     members = "".join(f'<tr><td>{n}</td><td>{a}</td><td>{f}</td></tr>' for n, a, f in EVENT_MEMBERS)
-    body = f"""
-<section class="page ev">
-  <div class="wrap">
-    <div class="tags"><span class="lab">Symposium</span></div>
-    <h1>文化的<wbr>デジタル<wbr>アーカイブ<wbr>活用<wbr>シンポジウム<small lang="en">Symposium on the Use of Cultural Digital Archives</small></h1>
-    <p class="pagesub">アーカイブを作り、残し、使う ― これまでとこれから</p>
-    <dl class="ev-facts">
-      <dt>日時</dt><dd><time datetime="2027-03-13">2027年3月13日（土）</time>10:00〜17:30<span class="dim">受付 9:30〜／懇親会 16:45〜17:30</span></dd>
-      <dt>会場</dt><dd>筑波大学 東京キャンパス文京校舎（茗荷谷）</dd>
-      <dt>参加</dt><dd>対面開催・参加無料・事前申込制（50名程度）</dd>
-      <dt>主催</dt><dd>{EVENT_ORGANIZER}</dd>
-      <dt>後援</dt><dd>日本財団HUMAIプログラム</dd>
-    </dl>
-    <p><a class="btn" href="{EVENT_FORM}" target="_blank" rel="noopener">参加を申し込む</a></p>
+    cta = f'<a class="ev-btn" href="{EVENT_FORM}" target="_blank" rel="noopener">参加を申し込む<span aria-hidden="true">→</span></a>'
 
-    <div class="blk">
-      <h2>開催にあたって</h2>
+    def sec(en, ja, inner):
+        return f'<section class="ev-sec"><h2><span lang="en">{en}</span>{ja}</h2><div class="ev-body">{inner}</div></section>'
+
+    s0 = sec("About", "開催にあたって", '''
       <p>文化財や伝承の資料がデジタルアーカイブとして公開され、人文学の資料を情報学の方法で読み解き、新しい表現につなげる取り組みが広がっています。</p>
       <p>その中で私たちは、人文社会領域とAIの融合を推進する日本財団HUMAIプログラムの支援を受け、妖怪・怪異の伝承を題材に研究と制作を進めてきました。国際日本文化研究センターが公開する「怪異・妖怪伝承データベース」を計算機で解析し、その結果をもとに、装置や体験型の作品として伝承を現代に結び直す試みです。</p>
       <p>こうした活動は、先人が作り、残し、公開してきたデジタルアーカイブがあって初めて成り立ちます。一方で、アーカイブをなぜ作り、どのように残してきたのかという経験は、使う側からはなかなか見えません。また、データを計算で扱うほど、計算で見えるものと人文学が問うてきたものとのあいだに、すれ違いを感じることもあります。</p>
-      <p>本シンポジウムでは、文化財のアーカイブの現場に携わる方、伝承のデータベースを作る側に立ってこられた方、メディアと文化の関係を長く見つめてこられた方の三名をお招きし、アーカイブのこれまでとこれからの活用を考えます。あわせて、研究グループの成果報告会を行います。</p>
-    </div>
-
-    <div class="blk">
-      <h2>プログラム</h2>
-      <div class="ev-scroll"><table class="ev-table"><thead><tr><th>時間</th><th>内容</th></tr></thead><tbody>{rows}</tbody></table></div>
+      <p>本シンポジウムでは、文化財のアーカイブの現場に携わる方、伝承のデータベースを作る側に立ってこられた方、メディアと文化の関係を長く見つめてこられた方の三名をお招きし、アーカイブのこれまでとこれからの活用を考えます。あわせて、研究グループの成果報告会を行います。</p>''')
+    s1 = sec("Program", "プログラム", f'''
+      <div class="ev-scroll"><table class="ev-table ev-program"><tbody>{rows}</tbody></table></div>
       <p class="note">講演題目は仮題です。決まりしだい更新します。</p>
-      {talks}
-    </div>
-
-    <div class="blk">
-      <h2>登壇者</h2>
-      {speakers}
-    </div>
-
-    <div class="blk">
-      <h2>主催・後援</h2>
+      {talks}''')
+    s2 = sec("Speakers", "登壇者", f'<div class="ev-speakers">{speakers}</div>')
+    s3 = sec("Organizers", "主催・後援", f'''
       <p>主催：{EVENT_ORGANIZER}<br>「大規模伝承データを用いた妖怪伝承の計算論的解析と、生成AIを媒介とした現代の『不可解な経験』の共有・意味形成基盤の創出」</p>
       <p>後援：日本財団HUMAIプログラム</p>
       <div class="ev-scroll ev-gap"><table class="ev-table ev-members"><thead><tr><th>氏名</th><th>所属</th><th>普段活動している領域</th></tr></thead><tbody>{members}</tbody></table></div>
-      <p class="note">研究と制作の成果：<a class="u" href="index.html">Project BAKEBAKE</a></p>
-    </div>
-
-    <div class="blk">
-      <h2>こんな方におすすめです</h2>
+      <p class="note">研究と制作の成果：<a class="u" href="index.html">Project BAKEBAKE</a></p>''')
+    s4 = sec("Audience", "こんな方におすすめです", '''
       <ul>
         <li>文化財・資料のデジタルアーカイブを運用している、または構築を考えている寺社、博物館、図書館、自治体の方</li>
         <li>人文学、民俗学、情報学、メディア研究、ヒューマン・コンピュータ・インタラクションの研究者と学生</li>
         <li>妖怪・怪異などの伝承を題材に、創作や展示を行っている方</li>
-      </ul>
-    </div>
-
-    <div class="blk">
-      <h2>会場・アクセス</h2>
+      </ul>''')
+    s5 = sec("Access", "会場・アクセス", '''
       <p>筑波大学 東京キャンパス文京校舎<br>〒112-0012 東京都文京区大塚3-29-1<br>講義室は確定次第お知らせします。</p>
       <ul>
         <li>東京メトロ丸ノ内線「茗荷谷（みょうがだに）」駅 出口1から徒歩3分程度</li>
         <li>東京メトロ有楽町線「護国寺」駅、丸ノ内線「新大塚」駅からもお越しいただけます</li>
       </ul>
-      <p class="note">公共交通機関をご利用ください。</p>
-    </div>
-
-    <div class="blk">
-      <h2>参加申込</h2>
+      <p class="note">公共交通機関をご利用ください。懇親会は東京都内の別会場で行います。詳細はお申し込みの方にご案内します。</p>''')
+    s6 = sec("Registration", "参加申込", f'''
       <ul>
         <li>参加費：無料</li>
         <li>定員：50名程度（定員に達しだい締め切ります）</li>
         <li>申込方法：<a class="u" href="{EVENT_FORM}" target="_blank" rel="noopener">申込フォーム</a>からお申し込みください</li>
-        <li>懇親会（16:45〜17:30）へのご参加も、申込フォームで伺います</li>
+        <li>懇親会（16:45〜、東京都内）へのご参加も、申込フォームで伺います。懇親会は別途会費（2,000〜3,000円）がかかります</li>
       </ul>
       <h3>記録について</h3>
-      <p>当日は、記録と開催報告のために写真撮影を行います。講演の録音・録画や資料の公開は、登壇者のご了承を得た範囲でのみ行います。</p>
+      <p>当日は、記録と開催報告のために写真撮影を行います。講演の録音・録画や資料の公開は、登壇者のご了承を得た範囲でのみ行います。</p>''')
+    s7 = sec("Contact", "お問い合わせ", f'''
+      <p>{EVENT_ORGANIZER}<br>清水 紘輔（筑波大学）<br>E-mail：<a class="u" href="mailto:shimizu@ai.iit.tsukuba.ac.jp">shimizu@ai.iit.tsukuba.ac.jp</a></p>''')
+    body = f"""
+<section class="page ev">
+  <div class="wrap">
+    <div class="ev-hero">
+      <div class="ev-head">
+        <div class="tags"><span class="lab">Symposium</span></div>
+        <h1>文化的<wbr>デジタル<wbr>アーカイブ<wbr>活用<wbr>シンポジウム</h1>
+        <p class="ev-en" lang="en">Symposium on the Use of Cultural Digital Archives</p>
+        <p class="ev-tag">アーカイブを作り、残し、使う<br>― これまでとこれから</p>
+      </div>
+      <p class="ev-date"><time datetime="2027-03-13"><span class="y">2027</span><span class="d">3.13</span><span class="w">SAT</span></time><span class="tm">10:00 – 16:35</span></p>
     </div>
+    <dl class="ev-facts">
+      <div><dt>会場</dt><dd>筑波大学 東京キャンパス文京校舎<br>（茗荷谷）</dd></div>
+      <div><dt>受付・懇親会</dt><dd>受付 9:30〜<br>懇親会 16:45〜（東京都内）</dd></div>
+      <div><dt>参加</dt><dd>対面開催・参加無料<br>事前申込制（50名程度）</dd></div>
+      <div><dt>主催・後援</dt><dd>主催：日本財団HUMAIプログラム Giant Step（GS03）研究グループ<br>後援：日本財団HUMAIプログラム</dd></div>
+    </dl>
+    <p class="ev-cta">{cta}</p>
 
-    <div class="blk">
-      <h2>お問い合わせ</h2>
-      <p>{EVENT_ORGANIZER}<br>池辺 莉々（日本女子大学）<br>E-mail：<a class="u" href="mailto:asagilabo11@gmail.com">asagilabo11@gmail.com</a></p>
+    {s0}
+
+    {s1}
+
+    {s2}
+
+    {s3}
+
+    {s4}
+
+    {s5}
+
+    {s6}
+
+    {s7}
+
+    <div class="ev-end">
+      <p><time datetime="2027-03-13">2027年3月13日（土）</time>10:00〜16:35<br><span class="dim">筑波大学 東京キャンパス文京校舎（茗荷谷）・参加無料</span></p>
+      {cta}
     </div>
   </div>
 </section>
