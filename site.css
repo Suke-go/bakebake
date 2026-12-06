@@ -244,3 +244,34 @@ footer{border-top:1px solid var(--hair);padding:48px 0 64px;font-size:13px;color
 .detail .txt p+p{margin-top:16px}
 .detail figure.strip{max-width:var(--text);margin-top:28px}
 .detail figure.strip img{aspect-ratio:6/1;object-fit:cover;width:100%}
+
+/* ---------- symposium (/event) ---------- */
+.ev h1{font-size:clamp(30px,4.6vw,60px);line-height:1.25;margin:14px 0 0}
+.ev h1 small{display:block;font-size:15px;color:var(--dim);margin-top:14px;letter-spacing:.02em;line-height:1.6}
+.ev .pagesub{font-size:clamp(17px,1.8vw,21px);margin:22px 0 32px}
+.ev-facts{display:grid;grid-template-columns:5em 1fr;gap:12px 24px;max-width:var(--text);margin:0;padding:22px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--hair)}
+.ev-facts dt{font-size:13px;color:var(--dim);letter-spacing:.08em;line-height:2.2}
+.ev-facts dd{margin:0}
+.ev-facts dd .dim{display:block}
+.ev-facts time{margin-right:.6em}
+.ev .blk{max-width:var(--text)}
+.ev .blk p+p{margin-top:16px}
+.ev h3{font-size:19px;font-weight:500;margin:36px 0 10px;line-height:1.5}
+.ev h3 small{font-size:14px;font-weight:400;color:var(--dim);margin-left:12px}
+.ev ul{margin:12px 0 0;padding-left:1.3em}
+.ev li+li{margin-top:6px}
+.ev .note{font-size:13.5px;color:var(--dim);margin-top:14px}
+.ev-scroll{overflow-x:auto}
+.ev-table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.7}
+.ev-table th,.ev-table td{text-align:left;vertical-align:top;padding:13px 18px 13px 0;border-bottom:1px solid var(--hair);font-weight:400}
+.ev-table thead th{font-size:13px;color:var(--dim);letter-spacing:.08em;border-bottom:1px solid var(--ink);padding-top:0}
+.ev-table td.t{white-space:nowrap;font-family:var(--num);color:var(--dim);width:9em}
+.ev-table tr.brk td{color:var(--dim);font-size:14px;padding-top:9px;padding-bottom:9px}
+.ev-table .part{display:inline-block;font-size:12px;color:#fff;background:var(--blue);padding:0 8px;line-height:21px;margin-right:10px;letter-spacing:.06em;vertical-align:2px}
+.ev-table .who{display:block;color:var(--dim);font-size:14px;margin-top:4px}
+.ev-person+.ev-person h3{margin-top:28px}
+@media(max-width:640px){.ev-facts{grid-template-columns:1fr;gap:0}.ev-facts dd{margin-bottom:12px}.ev-table td.t{width:auto}.ev-table .part{display:table;margin-bottom:4px}}
+.ev h1{word-break:keep-all;overflow-wrap:anywhere}
+.ev-gap{margin-top:24px}
+.ev-members td:first-child{white-space:nowrap}
+.ev-members td:last-child{width:32%}

@@ -112,7 +112,7 @@ E["works"] = [
 
 # ------------------------------------------------------------ activities (label, date, image, title, body, link)
 J["acts"] = [
-    ('Event', '2026/12/01', 'siggraph-asia-2026-presentation.jpg', 'SIGGRAPH Asia 2026にて発表しました', '2026年12月1日、マレーシア・クアラルンプールで開催されたSIGGRAPH Asia 2026のArt Papersにて、BAKEBAKEの「妖怪生成装置」についての論文を発表しました。SIGGRAPH Asiaは、コンピューターグラフィックスや、人とコンピューターの新しい関わり方をテーマにした国際会議・展示会です。会期初日にもかかわらず、たくさんの方々に発表を聞きに来ていただきました。\n\n発表は、真夜中の橋の上で聞こえる不思議な音の話から始めました。小豆を洗うようなその音に名前と姿が与えられて生まれたのが、妖怪「小豆洗い」です。人は昔から、説明のつかない体験に名前と姿を与えてきました。妖怪生成装置は、その営みを生成AIとともに今の時代に続けようとする試みです。AIを答えを出すためではなく、不思議に思い続けるために使うという考え方を紹介しました。発表を聞きながら、会場の皆さんにもスマートフォンから実際に装置を体験していただきました。\n\n発表後には、「Living Archive（生きたアーカイブ）」を中心にたくさんの議論ができました。伝承の記録そのものを保存していくこと。保存されてきた記録を手がかりに、伝承の営みを今あらためて実践（enact）し、何をつくるのか。そして、記録をもとに実践するときには、どんな点に気をつけるべきか。こうした問いをめぐって、これからの研究と展示につながる多くの視点をいただきました。\n\n会期中はほかの発表や展示にも足を運び、CGやインタラクションの最新の研究について見識を深めることができました。ご来場いただいた皆さま、ありがとうございました！\n\n発表題目：<span lang="en">Naming the Inexplicable: A Generative Apparatus for Rehearsing Yōkai-Making in Compressed Communal Time</span>\n\n著者：清水紘輔、池辺莉々、一倉弘毅、干川未来', ('https://doi.org/10.1145/3829215.3843681', '論文（ACM Digital Library）')),
+    ('Event', '2026/12/01', 'siggraph-asia-2026-presentation.jpg', 'SIGGRAPH Asia 2026にて発表しました', '2026年12月1日、マレーシア・クアラルンプールで開催されたSIGGRAPH Asia 2026のArt Papersにて、BAKEBAKEの「妖怪生成装置」についての論文を発表しました。今年のArt Papersは採択率11%という高い競争率の中での採択となりました。SIGGRAPH Asiaは、コンピューターグラフィックスや、人とコンピューターの新しい関わり方をテーマにした国際会議・展示会です。会期初日にもかかわらず、たくさんの方々に発表を聞きに来ていただきました。\n\n発表は、真夜中の橋の上で聞こえる不思議な音の話から始めました。小豆を洗うようなその音に名前と姿が与えられて生まれたのが、妖怪「小豆洗い」です。人は昔から、説明のつかない体験に名前と姿を与えてきました。妖怪生成装置は、その営みを生成AIとともに今の時代に続けようとする試みです。AIを答えを出すためではなく、不思議に思い続けるために使うという考え方を紹介しました。発表を聞きながら、会場の皆さんにもスマートフォンから実際に装置を体験していただきました。\n\n発表後には、「Living Archive（生きたアーカイブ）」を中心にたくさんの議論ができました。伝承の記録そのものを保存していくこと。保存されてきた記録を手がかりに、伝承の営みを今あらためて実践（enact）し、何をつくるのか。そして、記録をもとに実践するときには、どんな点に気をつけるべきか。こうした問いをめぐって、これからの研究と展示につながる多くの視点をいただきました。\n\n会期中はほかの発表や展示にも足を運び、CGやインタラクションの最新の研究について見識を深めることができました。ご来場いただいた皆さま、ありがとうございました！\n\n発表題目：<span lang="en">Naming the Inexplicable: A Generative Apparatus for Rehearsing Yōkai-Making in Compressed Communal Time</span>\n\n著者：清水紘輔、池辺莉々、一倉弘毅、干川未来', ('https://doi.org/10.1145/3829215.3843681', '論文（ACM Digital Library）')),
     ('Event', '2026/11/19', 'hai-2026-award-ceremony.jpg', 'HAI 2026でBest Poster Awardを受賞しました！', '2026年11月16日〜19日に大阪で開催された国際会議「HAI 2026」に参加し、BAKEBAKEの「妖怪生成装置」についてポスター発表を行いました。この発表が、最終日の11月19日にBest Poster Awardを受賞しました。\n\nHAI（International Conference on Human-Agent Interaction）は、人とエージェントの関わりを扱う国際会議で、今回が第14回です。\n\nふと感じた気配や、うまく言葉にできない違和感。妖怪生成装置は、そうした曖昧な体験を入力すると、昔から伝わる妖怪の話を手がかりに、名前や物語、姿の候補を提案します。利用者が選び、直しながら、自分の体験を一体の妖怪として見える形にしていきます。\n\nポスター会場では、参加者の皆さんに実際に装置を使っていただき、さまざまな妖怪が生まれました。そうした体験をもとに、妖怪をデザインするまでの過程でAIエージェントがどのような立ち位置にあるのかについて、たくさんの議論ができました。\n\n会場で発表を聞いてくださった皆さま、議論してくださった皆さまに感謝いたします。12月には、SIGGRAPH Asia 2026（マレーシア・クアラルンプール）でも妖怪生成装置を紹介します。\n\n受賞：<span lang="en">HAI 2026 Best Poster Award</span>\n\n発表題目：<span lang="en">BAKEBAKE: Making Ambiguous Experiences Visible through Generative Yōkai</span>\n\n著者：清水紘輔、池辺莉々、一倉弘毅、干川未来', ('https://doi.org/10.1145/3841580.3845680', '論文（ACM Digital Library）')),
     ('Event', '2026/11', 'hai-2026-logo.png', 'BAKEBAKE in HAI 2026', 'HAI 2026にて、BAKEBAKEの「妖怪生成装置」についての論文を発表します。HAI（International Conference on Human-Agent Interaction）は、人とエージェントの関わりを扱う国際会議です。第14回となる今回は、2026年11月16日〜19日に大阪で開催されます。\n\nふと感じた気配や、うまく言葉にできない違和感。妖怪生成装置は、そうした曖昧な体験を入力すると、昔から伝わる妖怪の話を手がかりに、名前や物語、姿の候補を提案します。利用者が選び、直しながら、自分の体験を一体の妖怪として見える形にしていきます。\n\n発表題目：<span lang="en">BAKEBAKE: Making Ambiguous Experiences Visible through Generative Yōkai</span>\n\n著者：清水紘輔、池辺莉々、一倉弘毅、干川未来', ('https://doi.org/10.1145/3841580.3845680', '論文（ACM Digital Library）')),
     ('Event', '2026/11/08', 'jsda-11th-2026-presentation.jpg', 'デジタルアーカイブ学会 第11回研究大会に参加しました！', '2026年11月8日、近畿大学 東大阪キャンパスで開催されたデジタルアーカイブ学会 第11回研究大会にて、BAKEBAKEメンバーの池辺莉々（日本女子大学）が「妖怪生成装置」の開発と、展示での実践について発表しました。\n\nデジタルアーカイブの公開は進んでいますが、アーカイブを検索して活用するには、ある程度の知識や関心が前提になります。今回の発表では、利用者自身の日常的な経験を入口にして、専門家でない人がアーカイブに出会うきっかけをつくることを目指しました。題材は「妖怪の誕生」です。人々は昔から、説明のつかない不思議な出来事を妖怪のしわざと考え、名前を付けて語り伝えることで、共同体の知識として共有してきました。\n\n妖怪生成装置では、日常の不思議な体験や、うまく言葉にできない不安を入力すると、国際日本文化研究センターの「怪異・妖怪伝承データベース」に収録された約3万件の伝承から、似た話を探し出します。その伝承を手がかりに生成AIが妖怪の名前や説明文、姿を提案し、利用者はそれを選んだり修正したりしながら、自分の体験から妖怪が生まれる過程をたどります。\n\n展示では66件の妖怪が生まれ、37人の参加者からアンケートの回答を得ました。あいまいだった経験が、名前や姿を与えられることで具体的になる様子が見られ、画像をつくる体験としてだけでなく、自分の不安や恐怖を表現する体験として受け止めた参加者もいました。妖怪とは「言葉にしにくい経験に名前を与えるもの」だという理解を、体験を通じて部分的に促せた手がかりが得られました。\n\n一方で、生成された結果だけを見ても、どこまでが伝承に基づき、どこからがAIによるものかを一目で見分けることはできません。発表では、AIの生成物をただ見せるのではなく、過去の記録と結びつけることの大切さを示しました。今後は、生成された妖怪と元の伝承との関係や来歴を表示し、参照した資料へ遡れる仕組みや、参加者に合わせて伝承データの細かさを調整する仕組みを検討していきます。\n\n発表題目：デジタルアーカイブを基盤とした不可解な体験の記述に向けた妖怪生成システムの開発<br>―生成AIと妖怪・怪異データベースを用いた実践と課題―\n\n発表者：池辺莉々<br>共同著者：一倉弘毅、干川未来、清水紘輔\n\n発表の予稿は「デジタルアーカイブ学会誌」第10巻 s2号に掲載され、J-STAGEでどなたでも無料でお読みいただけます。<a class="u" href="https://www.jstage.jst.go.jp/article/jsda/10/s2/10_s59/_article/-char/ja" target="_blank" rel="noopener">予稿を読む（J-STAGE）</a>', ('https://taikai.digitalarchivejapan.org/11th/', 'デジタルアーカイブ学会 第11回研究大会 公式サイト')),
@@ -135,7 +135,7 @@ J["acts"] = [
      "「拡張される現実、交差する未来：XRがひらく社会実装のフロンティア」（つくばスタートアップパーク）の Demo Table にて、XR 伝承体験システムを実機展示。", ("https://civicpower.jp/event/735/", "イベントページ")),
 ]
 E["acts"] = [
-    ('Event', '2026/12/01', 'siggraph-asia-2026-presentation.jpg', 'Presented at SIGGRAPH Asia 2026', 'On December 1, 2026, we presented our paper on BAKEBAKE’s yōkai-generating apparatus in the Art Papers program of SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia. SIGGRAPH Asia is an international conference and exhibition exploring computer graphics and new ways for people to interact with technology. Even though it was the first day of the conference, many people came to hear the talk.\n\nThe talk began with a strange sound heard on a bridge in the middle of the night. People in Japan gave that sound, like someone washing beans, a name and a form: the yōkai Azukiarai. People have long given names and forms to experiences they cannot explain, and the apparatus carries this practice into the present with generative AI. We introduced the idea of using AI not to find answers but to keep wondering. While listening, the audience tried the apparatus on their own smartphones.\n\nAfter the talk, we had many conversations centered on the idea of a living archive. Preserving folklore records is one task. Enacting the practice of folklore today through what has been preserved, and deciding what to make by doing so, is another. And when we enact folklore from its records, what should we be careful about? These questions gave us many perspectives to bring into our future research and exhibitions.\n\nDuring the conference, we also attended other talks and exhibitions and deepened our understanding of current research in computer graphics and interaction. Thank you to everyone who came!\n\nPaper title: Naming the Inexplicable: A Generative Apparatus for Rehearsing Yōkai-Making in Compressed Communal Time\n\nAuthors: Kosuke Shimizu, Riri Ikebe, Hiroki Ichikura, Mirai Hoshikawa', ('https://doi.org/10.1145/3829215.3843681', 'Paper (ACM Digital Library)')),
+    ('Event', '2026/12/01', 'siggraph-asia-2026-presentation.jpg', 'Presented at SIGGRAPH Asia 2026', 'On December 1, 2026, we presented our paper on BAKEBAKE’s yōkai-generating apparatus in the Art Papers program of SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia. Our paper was accepted to this year’s highly competitive Art Papers program, which had an acceptance rate of 11%. SIGGRAPH Asia is an international conference and exhibition exploring computer graphics and new ways for people to interact with technology. Even though it was the first day of the conference, many people came to hear the talk.\n\nThe talk began with a strange sound heard on a bridge in the middle of the night. People in Japan gave that sound, like someone washing beans, a name and a form: the yōkai Azukiarai. People have long given names and forms to experiences they cannot explain, and the apparatus carries this practice into the present with generative AI. We introduced the idea of using AI not to find answers but to keep wondering. While listening, the audience tried the apparatus on their own smartphones.\n\nAfter the talk, we had many conversations centered on the idea of a living archive. Preserving folklore records is one task. Enacting the practice of folklore today through what has been preserved, and deciding what to make by doing so, is another. And when we enact folklore from its records, what should we be careful about? These questions gave us many perspectives to bring into our future research and exhibitions.\n\nDuring the conference, we also attended other talks and exhibitions and deepened our understanding of current research in computer graphics and interaction. Thank you to everyone who came!\n\nPaper title: Naming the Inexplicable: A Generative Apparatus for Rehearsing Yōkai-Making in Compressed Communal Time\n\nAuthors: Kosuke Shimizu, Riri Ikebe, Hiroki Ichikura, Mirai Hoshikawa', ('https://doi.org/10.1145/3829215.3843681', 'Paper (ACM Digital Library)')),
     ('Event', '2026/11/19', 'hai-2026-award-ceremony.jpg', 'We received the Best Poster Award at HAI 2026!', 'We took part in HAI 2026, held in Osaka, Japan, on November 16–19, 2026, and presented a poster on BAKEBAKE’s yōkai-generating apparatus. On November 19, the final day of the conference, the presentation received the Best Poster Award.\n\nHAI, the International Conference on Human-Agent Interaction, explores how people and agents interact. This was its 14th edition.\n\nA presence you sensed for a moment, or an unease that is hard to put into words: describe such an ambiguous experience, and the apparatus draws on traditional yōkai folklore to suggest a name, a story, and an appearance. By choosing and revising the suggestions, participants make their experience visible as a yōkai.\n\nAt the poster, participants used the apparatus themselves and created many different yōkai. Building on those experiences, we had many conversations about the position an AI agent takes in the process of designing a yōkai.\n\nWe are grateful to everyone who visited the poster and discussed the work with us. In December, we will bring the apparatus to SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia.\n\nAward: HAI 2026 Best Poster Award\n\nPaper title: BAKEBAKE: Making Ambiguous Experiences Visible through Generative Yōkai\n\nAuthors: Kosuke Shimizu, Riri Ikebe, Hiroki Ichikura, Mirai Hoshikawa', ('https://doi.org/10.1145/3841580.3845680', 'Paper (ACM Digital Library)')),
     ('Event', '2026/11', 'hai-2026-logo.png', 'BAKEBAKE in HAI 2026', 'We are presenting a paper on BAKEBAKE’s yōkai-generating apparatus at HAI 2026. HAI, the International Conference on Human-Agent Interaction, explores how people and agents interact. Its 14th edition takes place on November 16–19, 2026, in Osaka, Japan.\n\nA presence you sensed for a moment, or an unease that is hard to put into words: describe such an ambiguous experience, and the apparatus draws on traditional yōkai folklore to suggest a name, a story, and an appearance. By choosing and revising the suggestions, participants make their experience visible as a yōkai.\n\nPaper title: BAKEBAKE: Making Ambiguous Experiences Visible through Generative Yōkai\n\nAuthors: Kosuke Shimizu, Riri Ikebe, Hiroki Ichikura, Mirai Hoshikawa', ('https://doi.org/10.1145/3841580.3845680', 'Paper (ACM Digital Library)')),
     ('Event', '2026/11/08', 'jsda-11th-2026-presentation.jpg', 'We joined the Japan Society for Digital Archive 11th Annual Meeting!', 'On November 8, 2026, BAKEBAKE member Riri Ikebe of Japan Women’s University presented our yōkai-generating apparatus and its exhibition practice at the 11th Annual Meeting of the Japan Society for Digital Archive, held at Kindai University’s Higashiosaka Campus.\n\nMore and more digital archives are open to the public, yet searching and using them still assumes some prior knowledge and interest. The talk proposed starting from people’s everyday experiences, so that non-specialists find their own way into an archive. Our subject is the birth of yōkai. For centuries, people have attributed strange events they could not explain to yōkai, named them, and passed the stories on as shared knowledge.\n\nVisitors describe a strange everyday experience or an unease that is hard to put into words. The apparatus then finds similar stories among about 30,000 records in the Kaii-Yokai Folklore Database maintained by the International Research Center for Japanese Studies. Guided by those stories, generative AI suggests a name, a description, and an image, and visitors choose or revise them, following how a yōkai is born from their own experience.\n\nAt our exhibitions, visitors created 66 yōkai, and 37 participants answered our questionnaire. Vague experiences became concrete once they had a name and a form, and some participants took the activity as a way to express their own anxieties and fears, not only as a way to make an image. The results suggest that the experience partly helped visitors understand yōkai as a way of naming experiences that are hard to put into words.\n\nAt the same time, a generated result alone does not show which parts come from folklore and which from AI. The talk argued that AI output should be tied to past records rather than simply displayed. Next, we will show the relationship and provenance between each generated yōkai and its source stories, let users trace it back to the records it drew on, and explore adjusting how detailed the folklore data is for each participant.\n\nTalk title: Developing a Yōkai Generation Interface to Describe Inexplicable Experiences via Digital Archives<br>Practical Challenges in Constructing a Platform with Generative AI and a Yōkai-Kaii Database\n\nPresenter: Riri Ikebe<br>Co-authors: Hiroki Ichikura, Mirai Hoshikawa, Kosuke Shimizu\n\nThe proceedings paper appears in the Journal of the Japan Society for Digital Archive, Vol. 10, No. s2, and is free to read on J-STAGE (in Japanese). <a class="u" href="https://www.jstage.jst.go.jp/article/jsda/10/s2/10_s59/_article/-char/ja" target="_blank" rel="noopener">Read the paper (J-STAGE)</a>', ('https://taikai.digitalarchivejapan.org/11th/', '11th Annual Meeting official website (Japanese)')),
@@ -229,8 +229,9 @@ def img(assets, name, alt="", cls="", color=False):
     return f'<img src="{assets}assets/{name}" alt="{alt}"{attr}>'
 
 
-def shell(lang, page, body, root, home=False, title=None, description=None):
-    """root: prefix back to the language root ('' or '../'). Assets sit one level above the EN root."""
+def shell(lang, page, body, root, home=False, title=None, description=None, langs=True, head=""):
+    """root: prefix back to the language root ('' or '../'). Assets sit one level above the EN root.
+    langs=False drops the JP/EN switch for pages that exist in one language only; head adds lines to <head>."""
     body = '\n'.join(line.rstrip() for line in body.splitlines())
     t = T[lang]
     assets = root + ("../" if lang == "en" else "")
@@ -240,7 +241,7 @@ def shell(lang, page, body, root, home=False, title=None, description=None):
         ja, en = root + cur, root + "en/" + cur
     else:
         ja, en = root + "../" + cur, root + cur
-    langs = f'<span class="langs"><a href="{ja}" class="{"cur" if lang=="ja" else ""}">JP</a><a href="{en}" class="{"cur" if lang=="en" else ""}">EN</a></span>'
+    langs = f'<span class="langs"><a href="{ja}" class="{"cur" if lang=="ja" else ""}">JP</a><a href="{en}" class="{"cur" if lang=="en" else ""}">EN</a></span>' if langs else ""
     fnav = "".join(f'<a href="{root}{p}.html">{n}</a>' for p, n in NAV)
     ttl = t["title"] + ("" if page == "index" else " | " + (title or dict(NAV).get(page, "")))
     return f"""<!DOCTYPE html>
@@ -255,7 +256,7 @@ def shell(lang, page, body, root, home=False, title=None, description=None):
 <meta property="og:title" content="{escape(ttl, quote=True)}">
 <meta property="og:description" content="{escape(description or t['full'], quote=True)}">
 <meta property="og:image" content="https://bakebake.org/assets/venue.jpg">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary_large_image">{head}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Tokumin:wght@400;500;700;800&display=swap">
@@ -574,6 +575,8 @@ def page_act_detail(lang, i):
         caption = '「妖怪とは何か」を紹介する、SIGGRAPH Asia 2026での発表の様子' if lang == 'ja' else 'Introducing what yōkai are during the SIGGRAPH Asia 2026 talk'
         media = f'<figure class="lead">{img(assets, image, caption, color=True)}<figcaption>{caption}</figcaption></figure>'
         photo = slide_deck(lang, assets, 'siggraph-asia-2026-slides', 24)
+        group = 'SIGGRAPH Asia 2026の会場にて' if lang == 'ja' else 'At the SIGGRAPH Asia 2026 venue'
+        photo += f'<figure class="lead activity-photo">{img(assets, "siggraph-asia-2026-group.jpg", group, color=True)}<figcaption>{group}</figcaption></figure>'
     if ACT_SLUGS[i] == 'hai-2026-award':
         captions = ('HAI 2026 Best Poster Awardの表彰の様子', '受賞発表の様子') if lang == 'ja' else (
             'Receiving the Best Poster Award at HAI 2026', 'The award announcement at HAI 2026')
@@ -636,6 +639,145 @@ def page_contact(lang):
     return shell(lang, "contact", body, "")
 
 
+# ------------------------------------------------------------ symposium (draft, not linked from the site)
+EVENT_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSf_eSm6PUXtLdW74Q2-Wv7HDk1ElmXZ6eussMmOqJ3R9tGNdw/viewform"
+EVENT_ORGANIZER = "日本財団HUMAIプログラム Giant Step（GS03）研究グループ"
+EVENT_PROGRAM = [  # (time, part, title, speaker); part empty for breaks
+    ("9:30〜", "", "受付", ""),
+    ("10:00〜10:10", "", "開会", ""),
+    ("10:10〜11:20", "第一部", "醍醐寺の文化財アーカイブ ― 作る理由と残す難しさ（仮題）", "姜 錫正 先生（醍醐寺霊宝館）"),
+    ("11:20〜13:00", "", "昼休憩", ""),
+    ("13:00〜14:10", "第二部", "人文知と情報知のはざまで ― データは人文学の問いに何を返せるか（仮題）", "山田 奨治 先生（国際日本文化研究センター）"),
+    ("14:10〜14:25", "", "休憩", ""),
+    ("14:25〜15:00", "成果報告会", "妖怪伝承データを用いた研究と制作", "主催研究グループ"),
+    ("15:00〜15:10", "", "休憩", ""),
+    ("15:10〜16:20", "第三部", "メディア・怪異・文化（仮題）", "原島 博 先生（東京大学名誉教授）"),
+    ("16:20〜16:35", "", "閉会", ""),
+    ("16:45〜17:30", "", "懇親会", ""),
+]
+EVENT_TALKS = [
+    ("第一部　アーカイブを作る理由と、残し続ける難しさ",
+     "醍醐寺では、文化財の調査と目録づくりを積み重ね、その電子化にも取り組まれてきました。そのアーカイブを例に、なぜ作る必要があったのか、何がきっかけで制作が始まったのかを伺います。あわせて、システムの移行や予算の確保、古くなっていくアーカイブをどう保つかなど、長く残し続けるうえでの実情についてお話しいただきます。", []),
+    ("第二部　人文知と情報知のはざまで",
+     "人文学の資料をデータとして扱うとき、人文学の問いと情報学の方法はどこで噛み合い、どこですれ違うのでしょうか。国際日本文化研究センターで、情報学の方法を用いて人文学の資料に向き合ってこられたお立場から、データが新しい見方につながる手応えと限界、そして文化資源を残すだけでなく使われ続けるものにするために何が要るのかを伺います。", []),
+    ("成果報告会",
+     "研究グループが、日本財団HUMAIプログラム Giant Step の採択研究の成果を報告します。",
+     ["伝承の記述を計算機で解析し、妖怪が語られてきた場所や暮らしの傾向を調べる研究",
+      "現代の人が抱える不可解な経験に、名前と姿を与える「妖怪生成装置」の制作と展示",
+      "空間音響や触覚の技術を用いて、伝承に語られた怪異を体験できる形にする表現"]),
+    ("第三部　メディア・怪異・文化",
+     "メディアが移り変わるなかで、怪異や妖怪をはじめとする文化はどのように表現され、受け継がれてきたのか。デジタルアーカイブは、これからの文化と表現にどのような役割を果たしうるのかを伺います。", []),
+]
+EVENT_SPEAKERS = [
+    ("姜 錫正 先生", "醍醐寺霊宝館", "第一部をご担当いただきます。醍醐寺の文化財とそのデジタル化の現場に携わっておられるお立場から、お話しいただきます。"),
+    ("山田 奨治 先生", "国際日本文化研究センター", "第二部をご担当いただきます。国際日本文化研究センターで、情報学と人文学のあいだを行き来する研究に取り組んでこられ、「怪異・妖怪伝承データベース」の制作にも携わってこられました。"),
+    ("原島 博 先生", "東京大学名誉教授", "第三部をご担当いただきます。顔学やコミュニケーション工学の研究に取り組まれ、メディアと人、文化の関係を長く見つめてこられました。"),
+]
+EVENT_MEMBERS = [
+    ("清水 紘輔（代表）", "筑波大学 情報学群 情報メディア創成学類", "バーチャルリアリティ、数理モデリング"),
+    ("池辺 莉々", "日本女子大学 文学部 歴史文化学科", "文献史料学、デジタルアーカイブ"),
+    ("干川 未来", "筑波大学大学院 知能機能システム学位プログラム", "ロボティクス"),
+    ("一倉 弘毅", "筑波大学大学院 知能機能システム学位プログラム／鹿児島県日置市 地域おこし協力隊", "三次元空間技術"),
+]
+
+
+def page_event():
+    """Japanese-only symposium page at /event. Kept out of the navigation and out of search engines while it is a draft."""
+    rows = "".join(
+        (f'<tr><td class="t">{tm}</td><td><span class="part">{part}</span>{ti}<span class="who">{who}</span></td></tr>' if part
+         else f'<tr class="brk"><td class="t">{tm}</td><td>{ti}</td></tr>')
+        for tm, part, ti, who in EVENT_PROGRAM)
+    talks = "".join(
+        f'<h3>{h}</h3><p>{p}</p>' + (f'<ul>{"".join(f"<li>{x}</li>" for x in items)}</ul>' if items else "")
+        for h, p, items in EVENT_TALKS)
+    speakers = "".join(f'<div class="ev-person"><h3>{n}<small>{a}</small></h3><p>{p}</p></div>' for n, a, p in EVENT_SPEAKERS)
+    members = "".join(f'<tr><td>{n}</td><td>{a}</td><td>{f}</td></tr>' for n, a, f in EVENT_MEMBERS)
+    body = f"""
+<section class="page ev">
+  <div class="wrap">
+    <div class="tags"><span class="lab">Symposium</span></div>
+    <h1>文化的<wbr>デジタル<wbr>アーカイブ<wbr>活用<wbr>シンポジウム<small lang="en">Symposium on the Use of Cultural Digital Archives</small></h1>
+    <p class="pagesub">アーカイブを作り、残し、使う ― これまでとこれから</p>
+    <dl class="ev-facts">
+      <dt>日時</dt><dd><time datetime="2027-03-13">2027年3月13日（土）</time>10:00〜17:30<span class="dim">受付 9:30〜／懇親会 16:45〜17:30</span></dd>
+      <dt>会場</dt><dd>筑波大学 東京キャンパス文京校舎（茗荷谷）</dd>
+      <dt>参加</dt><dd>対面開催・参加無料・事前申込制（50名程度）</dd>
+      <dt>主催</dt><dd>{EVENT_ORGANIZER}</dd>
+      <dt>後援</dt><dd>日本財団HUMAIプログラム</dd>
+    </dl>
+    <p><a class="btn" href="{EVENT_FORM}" target="_blank" rel="noopener">参加を申し込む</a></p>
+
+    <div class="blk">
+      <h2>開催にあたって</h2>
+      <p>文化財や伝承の資料がデジタルアーカイブとして公開され、人文学の資料を情報学の方法で読み解き、新しい表現につなげる取り組みが広がっています。</p>
+      <p>その中で私たちは、人文社会領域とAIの融合を推進する日本財団HUMAIプログラムの支援を受け、妖怪・怪異の伝承を題材に研究と制作を進めてきました。国際日本文化研究センターが公開する「怪異・妖怪伝承データベース」を計算機で解析し、その結果をもとに、装置や体験型の作品として伝承を現代に結び直す試みです。</p>
+      <p>こうした活動は、先人が作り、残し、公開してきたデジタルアーカイブがあって初めて成り立ちます。一方で、アーカイブをなぜ作り、どのように残してきたのかという経験は、使う側からはなかなか見えません。また、データを計算で扱うほど、計算で見えるものと人文学が問うてきたものとのあいだに、すれ違いを感じることもあります。</p>
+      <p>本シンポジウムでは、文化財のアーカイブの現場に携わる方、伝承のデータベースを作る側に立ってこられた方、メディアと文化の関係を長く見つめてこられた方の三名をお招きし、アーカイブのこれまでとこれからの活用を考えます。あわせて、研究グループの成果報告会を行います。</p>
+    </div>
+
+    <div class="blk">
+      <h2>プログラム</h2>
+      <div class="ev-scroll"><table class="ev-table"><thead><tr><th>時間</th><th>内容</th></tr></thead><tbody>{rows}</tbody></table></div>
+      <p class="note">講演題目は仮題です。決まりしだい更新します。</p>
+      {talks}
+    </div>
+
+    <div class="blk">
+      <h2>登壇者</h2>
+      {speakers}
+    </div>
+
+    <div class="blk">
+      <h2>主催・後援</h2>
+      <p>主催：{EVENT_ORGANIZER}<br>「大規模伝承データを用いた妖怪伝承の計算論的解析と、生成AIを媒介とした現代の『不可解な経験』の共有・意味形成基盤の創出」</p>
+      <p>後援：日本財団HUMAIプログラム</p>
+      <div class="ev-scroll ev-gap"><table class="ev-table ev-members"><thead><tr><th>氏名</th><th>所属</th><th>普段活動している領域</th></tr></thead><tbody>{members}</tbody></table></div>
+      <p class="note">研究と制作の成果：<a class="u" href="index.html">Project BAKEBAKE</a></p>
+    </div>
+
+    <div class="blk">
+      <h2>こんな方におすすめです</h2>
+      <ul>
+        <li>文化財・資料のデジタルアーカイブを運用している、または構築を考えている寺社、博物館、図書館、自治体の方</li>
+        <li>人文学、民俗学、情報学、メディア研究、ヒューマン・コンピュータ・インタラクションの研究者と学生</li>
+        <li>妖怪・怪異などの伝承を題材に、創作や展示を行っている方</li>
+      </ul>
+    </div>
+
+    <div class="blk">
+      <h2>会場・アクセス</h2>
+      <p>筑波大学 東京キャンパス文京校舎<br>〒112-0012 東京都文京区大塚3-29-1<br>講義室は確定次第お知らせします。</p>
+      <ul>
+        <li>東京メトロ丸ノ内線「茗荷谷（みょうがだに）」駅 出口1から徒歩3分程度</li>
+        <li>東京メトロ有楽町線「護国寺」駅、丸ノ内線「新大塚」駅からもお越しいただけます</li>
+      </ul>
+      <p class="note">公共交通機関をご利用ください。</p>
+    </div>
+
+    <div class="blk">
+      <h2>参加申込</h2>
+      <ul>
+        <li>参加費：無料</li>
+        <li>定員：50名程度（定員に達しだい締め切ります）</li>
+        <li>申込方法：<a class="u" href="{EVENT_FORM}" target="_blank" rel="noopener">申込フォーム</a>からお申し込みください</li>
+        <li>懇親会（16:45〜17:30）へのご参加も、申込フォームで伺います</li>
+      </ul>
+      <h3>記録について</h3>
+      <p>当日は、記録と開催報告のために写真撮影を行います。講演の録音・録画や資料の公開は、登壇者のご了承を得た範囲でのみ行います。</p>
+    </div>
+
+    <div class="blk">
+      <h2>お問い合わせ</h2>
+      <p>{EVENT_ORGANIZER}<br>池辺 莉々（日本女子大学）<br>E-mail：<a class="u" href="mailto:asagilabo11@gmail.com">asagilabo11@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+"""
+    return shell("ja", "event.html", body, "", title="文化的デジタルアーカイブ活用シンポジウム",
+                 description="2027年3月13日（土）、筑波大学 東京キャンパス文京校舎にて。アーカイブを作り、残し、使う ― これまでとこれから。参加無料・事前申込制。",
+                 langs=False, head='\n<meta name="robots" content="noindex">')
+
+
 BUILDERS = dict(index=page_index, about=page_about, team=page_team, works=page_works,
                 activities=page_activities, publications=page_publications, articles=page_articles, contact=page_contact)
 
@@ -651,4 +793,5 @@ if __name__ == "__main__":
             (out / "works" / f"{slug}.html").write_text(page_work_detail(lang, i), encoding="utf-8"); n += 1
         for i, slug in enumerate(ACT_SLUGS):
             (out / "activities" / f"{slug}.html").write_text(page_act_detail(lang, i), encoding="utf-8"); n += 1
+    (ROOT / "event.html").write_text(page_event(), encoding="utf-8"); n += 1
     print("built", n, "pages")
