@@ -726,7 +726,8 @@ def page_event():
         <li>東京メトロ丸ノ内線「茗荷谷（みょうがだに）」駅 出口1から徒歩3分程度</li>
         <li>東京メトロ有楽町線「護国寺」駅、丸ノ内線「新大塚」駅からもお越しいただけます</li>
       </ul>
-      <p class="note">公共交通機関をご利用ください。懇親会は東京都内の別会場で行います。詳細はお申し込みの方にご案内します。</p>''')
+      <p class="note">公共交通機関をご利用ください。懇親会は東京都内の別会場で行います。詳細はお申し込みの方にご案内します。</p>
+      <figure class="ev-map"><iframe src="https://maps.google.com/maps?q=%E7%AD%91%E6%B3%A2%E5%A4%A7%E5%AD%A6%20%E6%9D%B1%E4%BA%AC%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9%E6%96%87%E4%BA%AC%E6%A0%A1%E8%88%8E&z=16&hl=ja&output=embed" title="筑波大学 東京キャンパス文京校舎の地図" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><figcaption><a class="u" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%AD%91%E6%B3%A2%E5%A4%A7%E5%AD%A6%20%E6%9D%B1%E4%BA%AC%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9%E6%96%87%E4%BA%AC%E6%A0%A1%E8%88%8E" target="_blank" rel="noopener">Google マップで開く</a></figcaption></figure>''')
     s6 = sec("Registration", "参加申込", f'''
       <ul>
         <li>参加費：無料</li>
@@ -739,6 +740,7 @@ def page_event():
     s7 = sec("Contact", "お問い合わせ", f'''
       <p>{EVENT_ORGANIZER}<br>清水 紘輔（筑波大学）<br>E-mail：<a class="u" href="mailto:shimizu@ai.iit.tsukuba.ac.jp">shimizu@ai.iit.tsukuba.ac.jp</a></p>''')
     body = f"""
+<canvas class="ev-air" aria-hidden="true"></canvas>
 <section class="page ev">
   <div class="wrap">
     <div class="ev-hero">
@@ -780,6 +782,7 @@ def page_event():
     </div>
   </div>
 </section>
+<script src="assets/event-air.js" defer></script>
 """
     return shell("ja", "event.html", body, "", title="文化的デジタルアーカイブ活用シンポジウム",
                  description="2027年3月13日（土）、筑波大学 東京キャンパス文京校舎にて。アーカイブを作り、残し、使う ― これまでとこれから。参加無料・事前申込制。",
