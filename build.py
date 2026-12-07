@@ -715,8 +715,10 @@ def page_event():
       <p class="note">講演題目は仮題です。決まりしだい更新します。</p>
       {talks}''')
     s2 = sec("Speakers", "登壇者", f'<div class="ev-speakers">{speakers}</div>')
+    research_title = J["hero_sub"].replace("<br>", "<wbr>").replace("共有・", "<wbr>共有・")
     s3 = sec("Organizers", "主催・後援", f'''
-      <p>主催：{EVENT_ORGANIZER}<br>「{J["full"]}」</p>
+      <p>主催：{EVENT_ORGANIZER}</p>
+      <p class="ev-research-title">「{research_title}」</p>
       <p>後援：日本財団HUMAIプログラム</p>
       <div class="ev-scroll ev-gap"><table class="ev-table ev-members"><thead><tr><th>氏名</th><th>所属</th><th>普段活動している領域</th></tr></thead><tbody>{members}</tbody></table></div>
       <p class="note">研究と制作の成果：<a class="u" href="index.html">Project BAKEBAKE</a></p>''')
@@ -737,7 +739,8 @@ def page_event():
     s6 = sec("Registration", "参加申込", f'''
       <ul>
         <li>参加費：無料</li>
-        <li>定員：50名程度（定員に達しだい締め切ります）</li>
+        <li>会場定員：50名程度（定員に達しだい締め切ります）</li>
+        <li>オンライン配信予定</li>
         <li>申込方法：<a class="u" href="{EVENT_FORM}" target="_blank" rel="noopener">申込フォーム</a>からお申し込みください</li>
         <li>懇親会（16:45〜、東京都内）へのご参加も、申込フォームで伺います。懇親会は別途会費（2,000〜3,000円）がかかります</li>
       </ul>
@@ -761,7 +764,7 @@ def page_event():
     <dl class="ev-facts">
       <div><dt>会場</dt><dd>筑波大学 東京キャンパス文京校舎（茗荷谷）</dd></div>
       <div><dt>受付・懇親会</dt><dd>受付 9:30〜<br>懇親会 16:45〜（東京都内）</dd></div>
-      <div><dt>参加</dt><dd>対面開催・参加無料・事前申込制（50名程度）</dd></div>
+      <div><dt>参加</dt><dd>会場参加：無料・事前申込制（50名程度）<br>オンライン配信予定</dd></div>
       <div><dt>主催・後援</dt><dd>主催：日本財団HUMAIプログラム Giant Step（GS03）研究グループ<br>後援：日本財団HUMAIプログラム</dd></div>
     </dl>
     <p class="ev-cta">{cta}</p>
