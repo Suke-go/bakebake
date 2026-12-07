@@ -291,24 +291,35 @@ footer{border-top:1px solid var(--hair);padding:48px 0 64px;font-size:13px;color
 .ev-members td:last-child{width:32%}
 .ev-person{
   display:grid;
-  grid-template-columns:minmax(218px,29%) minmax(0,1fr);
+  grid-template-columns:minmax(0,1fr);
+  grid-template-areas:"identity" "bio";
   align-items:start;
-  gap:12px clamp(16px,2vw,32px);
-  padding:20px 0;
+  gap:10px clamp(20px,2.5vw,34px);
+  padding:24px 0;
   scroll-margin-top:110px;
 }
 .ev-person:first-child{padding-top:0}
 .ev-person+.ev-person{border-top:1px solid var(--hair)}
-.ev-person header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.ev-person:has(.ev-portrait){
+  grid-template-columns:clamp(108px,9vw,132px) minmax(0,1fr);
+  grid-template-areas:"portrait identity" "portrait bio";
+  grid-template-rows:auto 1fr;
+}
+.ev-person header{grid-area:identity;display:flex;flex-wrap:wrap;align-items:baseline;column-gap:14px}
+.ev-person header .ev-slot{flex-basis:100%}
 .ev-slot{color:var(--blue);font-size:12px;letter-spacing:.08em}
 .ev-person h3{font-size:23px;font-weight:500;line-height:1.4;margin:3px 0}
 .ev-person h3 small{font-size:14px;font-weight:400}
 .ev-person .aff{font-size:13.5px;line-height:1.65;color:var(--dim)}
-.ev-bio{font-size:15px;line-height:1.85}
-.ev-portrait{flex:none;width:76px;height:76px;object-fit:cover;object-position:center 38%}
+.ev-bio{grid-area:bio;max-width:46em;font-size:15px;line-height:1.85}
+.ev-portrait{grid-area:portrait;width:100%;height:auto}
 @media(max-width:640px){
-  .ev-person{grid-template-columns:minmax(0,1fr)}
-  .ev-portrait{width:72px;height:72px}
+  .ev-person:has(.ev-portrait){
+    grid-template-columns:78px minmax(0,1fr);
+    grid-template-areas:"portrait identity" "bio bio";
+    row-gap:16px;
+  }
+  .ev-person header{display:block;align-self:center}
 }
 .ev-end{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:clamp(72px,9vw,128px);padding:clamp(28px,4vw,48px);background:var(--soft)}
 .ev-end p{font-size:17px;line-height:1.8}

@@ -693,8 +693,8 @@ def page_event():
     profiles = []
     for index, (name, affiliation, part, bio, photo) in enumerate(EVENT_SPEAKERS, 1):
         portrait = f'<img class="ev-portrait" src="{photo}" alt="" width="689" height="957" loading="lazy">' if photo else ""
-        profiles.append(f'<article class="ev-person" id="speaker-{index}"><header><div><span class="ev-slot">{part}</span>'
-                        f'<h3>{name} <small>先生</small></h3><p class="aff">{affiliation}</p></div>{portrait}</header>'
+        profiles.append(f'<article class="ev-person" id="speaker-{index}">{portrait}<header><span class="ev-slot">{part}</span>'
+                        f'<h3>{name} <small>先生</small></h3><p class="aff">{affiliation}</p></header>'
                         f'<p class="ev-bio">{bio}</p></article>')
     speakers = "".join(profiles)
     members = "".join(
