@@ -649,7 +649,7 @@ EVENT_PROGRAM = [  # (time, part, title, speaker); part empty for breaks
     ("11:20〜13:00", "", "昼休憩", ""),
     ("13:00〜14:10", "第二部", "人文知と情報知のはざまで ― データは人文学の問いに何を返せるか（仮題）", "山田 奨治 先生（国際日本文化研究センター）"),
     ("14:10〜14:25", "", "休憩", ""),
-    ("14:25〜15:00", "成果報告会", "妖怪伝承データを用いた研究と制作", "主催研究グループ"),
+    ("14:25〜15:00", "成果報告会", J["full"], EVENT_ORGANIZER),
     ("15:00〜15:10", "", "休憩", ""),
     ("15:10〜16:20", "第三部", "メディア・怪異・文化（仮題）", "原島 博 先生（東京大学名誉教授）"),
     ("16:20〜16:35", "", "閉会", ""),
@@ -660,8 +660,8 @@ EVENT_TALKS = [
      "醍醐寺では、文化財の調査と目録づくりを積み重ね、その電子化にも取り組まれてきました。そのアーカイブを例に、なぜ作る必要があったのか、何がきっかけで制作が始まったのかを伺います。あわせて、システムの移行や予算の確保、古くなっていくアーカイブをどう保つかなど、長く残し続けるうえでの実情についてお話しいただきます。", []),
     ("第二部　人文知と情報知のはざまで",
      "人文学の資料をデータとして扱うとき、人文学の問いと情報学の方法はどこで噛み合い、どこですれ違うのでしょうか。国際日本文化研究センターで、情報学の方法を用いて人文学の資料に向き合ってこられたお立場から、データが新しい見方につながる手応えと限界、そして文化資源を残すだけでなく使われ続けるものにするために何が要るのかを伺います。", []),
-    ("成果報告会",
-     "研究グループが、日本財団HUMAIプログラム Giant Step の採択研究の成果を報告します。",
+    (f"成果報告会　{J['full']}",
+     "日本財団HUMAIプログラム Giant Step の採択研究から、妖怪伝承の分析、妖怪生成装置の制作、音や触覚を使った展示について報告します。",
      ["伝承の記述を計算機で解析し、妖怪が語られてきた場所や暮らしの傾向を調べる研究",
       "現代の人が抱える不可解な経験に、名前と姿を与える「妖怪生成装置」の制作と展示",
       "空間音響や触覚の技術を用いて、伝承に語られた怪異を体験できる形にする表現"]),
@@ -669,15 +669,15 @@ EVENT_TALKS = [
      "メディアが移り変わるなかで、怪異や妖怪をはじめとする文化はどのように表現され、受け継がれてきたのか。デジタルアーカイブは、これからの文化と表現にどのような役割を果たしうるのかを伺います。", []),
 ]
 EVENT_SPEAKERS = [
-    ("姜 錫正 先生", "醍醐寺霊宝館", "第一部", "第一部をご担当いただきます。醍醐寺の文化財とそのデジタル化の現場に携わっておられるお立場から、お話しいただきます。", "", ""),
-    ("山田 奨治 先生", "国際日本文化研究センター", "第二部", "第二部をご担当いただきます。国際日本文化研究センターで、情報学と人文学のあいだを行き来する研究に取り組んでこられ、「怪異・妖怪伝承データベース」の制作にも携わってこられました。", "", ""),
-    ("原島 博氏", "東京大学名誉教授", "第三部", "研究分野は情報理論、信号処理、ヒューマンコミュニケーション技術、顔学など。東京大学大学院情報学環の立ち上げなど、文系・理系・アート・科学の垣根を超えた学問体系の構築に尽力された。2011年6月から、個人講演会「HC塾」を毎月開催している。", "Hiroshi Harashima", "assets/hiroshi-harashima.png"),
+    ("姜 錫正", "醍醐寺霊宝館", "第一部", "第一部をご担当いただきます。醍醐寺の文化財とそのデジタル化の現場に携わっておられるお立場から、お話しいただきます。", ""),
+    ("山田 奨治", "国際日本文化研究センター", "第二部", "第二部をご担当いただきます。国際日本文化研究センターで、情報学と人文学のあいだを行き来する研究に取り組んでこられ、「怪異・妖怪伝承データベース」の制作にも携わってこられました。", ""),
+    ("原島 博", "東京大学名誉教授", "第三部", "研究分野は情報理論、信号処理、ヒューマンコミュニケーション技術、顔学など。東京大学大学院情報学環の立ち上げなど、文系・理系・アート・科学の垣根を超えた学問体系の構築に尽力された。2011年6月から、個人講演会「HC塾」を毎月開催している。", "assets/hiroshi-harashima.png"),
 ]
 EVENT_MEMBERS = [
-    ("清水 紘輔（代表）", "筑波大学 情報学群 情報メディア創成学類", "バーチャルリアリティ、数理モデリング"),
-    ("池辺 莉々", "日本女子大学 文学部 歴史文化学科", "文献史料学、デジタルアーカイブ"),
-    ("干川 未来", "筑波大学大学院 知能機能システム学位プログラム", "ロボティクス"),
-    ("一倉 弘毅", "筑波大学大学院 知能機能システム学位プログラム／鹿児島県日置市 地域おこし協力隊", "三次元空間技術"),
+    ("清水 紘輔（代表）", ["筑波大学 情報学群 情報メディア創成学類"], ["バーチャルリアリティ", "数理モデリング"]),
+    ("池辺 莉々", ["日本女子大学 文学部 歴史文化学科"], ["文献史料学", "デジタルアーカイブ"]),
+    ("干川 未来", ["筑波大学大学院 知能機能システム学位プログラム"], ["ロボティクス"]),
+    ("一倉 弘毅", ["筑波大学大学院 知能機能システム学位プログラム", "鹿児島県日置市 地域おこし協力隊"], ["三次元空間技術"]),
 ]
 
 
@@ -691,13 +691,15 @@ def page_event():
         f'<h3>{h}</h3><p>{p}</p>' + (f'<ul>{"".join(f"<li>{x}</li>" for x in items)}</ul>' if items else "")
         for h, p, items in EVENT_TALKS)
     profiles = []
-    for name, affiliation, part, bio, english, photo in EVENT_SPEAKERS:
-        roman = f'<small lang="en">{english}</small>' if english else ""
+    for index, (name, affiliation, part, bio, photo) in enumerate(EVENT_SPEAKERS, 1):
         portrait = f'<img class="ev-portrait" src="{photo}" alt="" width="689" height="957" loading="lazy">' if photo else ""
-        profiles.append(f'<div class="ev-person" id="speaker-{len(profiles) + 1}"><span class="part">{part}</span>'
-                        f'<h3>{name}{roman}</h3><p class="aff">{affiliation}</p>{portrait}<p>{bio}</p></div>')
+        profiles.append(f'<article class="ev-person" id="speaker-{index}"><header><span class="ev-slot">{part}</span>'
+                        f'<h3>{name} <small>先生</small></h3><p class="aff">{affiliation}</p></header>'
+                        f'{portrait}<p class="ev-bio">{bio}</p></article>')
     speakers = "".join(profiles)
-    members = "".join(f'<tr><td>{n}</td><td>{a}</td><td>{f}</td></tr>' for n, a, f in EVENT_MEMBERS)
+    members = "".join(
+        f'<tr><td>{name}</td><td>{"<br>".join(affiliations)}</td><td>{"<br>".join(fields)}</td></tr>'
+        for name, affiliations, fields in EVENT_MEMBERS)
     cta = f'<a class="ev-btn" href="{EVENT_FORM}" target="_blank" rel="noopener">参加を申し込む<span aria-hidden="true">→</span></a>'
 
     def sec(en, ja, inner):
@@ -714,7 +716,7 @@ def page_event():
       {talks}''')
     s2 = sec("Speakers", "登壇者", f'<div class="ev-speakers">{speakers}</div>')
     s3 = sec("Organizers", "主催・後援", f'''
-      <p>主催：{EVENT_ORGANIZER}<br>「大規模伝承データを用いた妖怪伝承の計算論的解析と、生成AIを媒介とした現代の『不可解な経験』の共有・意味形成基盤の創出」</p>
+      <p>主催：{EVENT_ORGANIZER}<br>「{J["full"]}」</p>
       <p>後援：日本財団HUMAIプログラム</p>
       <div class="ev-scroll ev-gap"><table class="ev-table ev-members"><thead><tr><th>氏名</th><th>所属</th><th>普段活動している領域</th></tr></thead><tbody>{members}</tbody></table></div>
       <p class="note">研究と制作の成果：<a class="u" href="index.html">Project BAKEBAKE</a></p>''')
