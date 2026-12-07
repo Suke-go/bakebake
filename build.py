@@ -671,7 +671,7 @@ EVENT_TALKS = [
 EVENT_SPEAKERS = [
     ("姜 錫正", "醍醐寺霊宝館", "第一部", "第一部をご担当いただきます。醍醐寺の文化財とそのデジタル化の現場に携わっておられるお立場から、お話しいただきます。", ""),
     ("山田 奨治", "国際日本文化研究センター", "第二部", "第二部をご担当いただきます。国際日本文化研究センターで、情報学と人文学のあいだを行き来する研究に取り組んでこられ、「怪異・妖怪伝承データベース」の制作にも携わってこられました。", ""),
-    ("原島 博", "東京大学名誉教授", "第三部", "研究分野は情報理論、信号処理、ヒューマンコミュニケーション技術、顔学など。東京大学大学院情報学環の立ち上げなど、文系・理系・アート・科学の垣根を超えた学問体系の構築に尽力された。2011年6月から、個人講演会「HC塾」を毎月開催している。", "assets/hiroshi-harashima.png"),
+    ("原島 博", "東京大学名誉教授", "第三部", "情報理論や信号処理を基礎に、人と人とのコミュニケーションを支える技術を研究してきました。顔の表情や印象を探る「顔学」を提唱し、1995年に日本顔学会を設立しました。東京大学では文理を横断する大学院情報学環の創設に携わり、2011年6月からは毎月「原島塾（HC塾）」で講演を続けています。", "assets/hiroshi-harashima.png"),
 ]
 EVENT_MEMBERS = [
     ("清水 紘輔（代表）", ["筑波大学 情報学群 情報メディア創成学類"], ["バーチャルリアリティ", "数理モデリング"]),
@@ -693,9 +693,9 @@ def page_event():
     profiles = []
     for index, (name, affiliation, part, bio, photo) in enumerate(EVENT_SPEAKERS, 1):
         portrait = f'<img class="ev-portrait" src="{photo}" alt="" width="689" height="957" loading="lazy">' if photo else ""
-        profiles.append(f'<article class="ev-person" id="speaker-{index}"><header><span class="ev-slot">{part}</span>'
-                        f'<h3>{name} <small>先生</small></h3><p class="aff">{affiliation}</p></header>'
-                        f'{portrait}<p class="ev-bio">{bio}</p></article>')
+        profiles.append(f'<article class="ev-person" id="speaker-{index}"><header><div><span class="ev-slot">{part}</span>'
+                        f'<h3>{name} <small>先生</small></h3><p class="aff">{affiliation}</p></div>{portrait}</header>'
+                        f'<p class="ev-bio">{bio}</p></article>')
     speakers = "".join(profiles)
     members = "".join(
         f'<tr><td>{name}</td><td>{"<br>".join(affiliations)}</td><td>{"<br>".join(fields)}</td></tr>'
