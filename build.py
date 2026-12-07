@@ -669,9 +669,9 @@ EVENT_TALKS = [
      "メディアが移り変わるなかで、怪異や妖怪をはじめとする文化はどのように表現され、受け継がれてきたのか。デジタルアーカイブは、これからの文化と表現にどのような役割を果たしうるのかを伺います。", []),
 ]
 EVENT_SPEAKERS = [
-    ("姜 錫正 先生", "醍醐寺霊宝館", "第一部", "第一部をご担当いただきます。醍醐寺の文化財とそのデジタル化の現場に携わっておられるお立場から、お話しいただきます。"),
-    ("山田 奨治 先生", "国際日本文化研究センター", "第二部", "第二部をご担当いただきます。国際日本文化研究センターで、情報学と人文学のあいだを行き来する研究に取り組んでこられ、「怪異・妖怪伝承データベース」の制作にも携わってこられました。"),
-    ("原島 博 先生", "東京大学名誉教授", "第三部", "第三部をご担当いただきます。顔学やコミュニケーション工学の研究に取り組まれ、メディアと人、文化の関係を長く見つめてこられました。"),
+    ("姜 錫正 先生", "醍醐寺霊宝館", "第一部", "第一部をご担当いただきます。醍醐寺の文化財とそのデジタル化の現場に携わっておられるお立場から、お話しいただきます。", "", ""),
+    ("山田 奨治 先生", "国際日本文化研究センター", "第二部", "第二部をご担当いただきます。国際日本文化研究センターで、情報学と人文学のあいだを行き来する研究に取り組んでこられ、「怪異・妖怪伝承データベース」の制作にも携わってこられました。", "", ""),
+    ("原島 博氏", "東京大学名誉教授", "第三部", "研究分野は情報理論、信号処理、ヒューマンコミュニケーション技術、顔学など。東京大学大学院情報学環の立ち上げなど、文系・理系・アート・科学の垣根を超えた学問体系の構築に尽力された。2011年6月から、個人講演会「HC塾」を毎月開催している。", "Hiroshi Harashima", "assets/hiroshi-harashima.png"),
 ]
 EVENT_MEMBERS = [
     ("清水 紘輔（代表）", "筑波大学 情報学群 情報メディア創成学類", "バーチャルリアリティ、数理モデリング"),
@@ -690,9 +690,13 @@ def page_event():
     talks = "".join(
         f'<h3>{h}</h3><p>{p}</p>' + (f'<ul>{"".join(f"<li>{x}</li>" for x in items)}</ul>' if items else "")
         for h, p, items in EVENT_TALKS)
-    speakers = "".join(
-        f'<div class="ev-person"><span class="part">{part}</span><h3>{n}</h3><p class="aff">{a}</p><p>{p}</p></div>'
-        for n, a, part, p in EVENT_SPEAKERS)
+    profiles = []
+    for name, affiliation, part, bio, english, photo in EVENT_SPEAKERS:
+        roman = f'<small lang="en">{english}</small>' if english else ""
+        portrait = f'<img class="ev-portrait" src="{photo}" alt="" width="689" height="957" loading="lazy">' if photo else ""
+        profiles.append(f'<div class="ev-person" id="speaker-{len(profiles) + 1}"><span class="part">{part}</span>'
+                        f'<h3>{name}{roman}</h3><p class="aff">{affiliation}</p>{portrait}<p>{bio}</p></div>')
+    speakers = "".join(profiles)
     members = "".join(f'<tr><td>{n}</td><td>{a}</td><td>{f}</td></tr>' for n, a, f in EVENT_MEMBERS)
     cta = f'<a class="ev-btn" href="{EVENT_FORM}" target="_blank" rel="noopener">参加を申し込む<span aria-hidden="true">→</span></a>'
 

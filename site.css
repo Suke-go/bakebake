@@ -293,6 +293,9 @@ footer{border-top:1px solid var(--hair);padding:48px 0 64px;font-size:13px;color
 .ev-person{border-top:1px solid var(--ink);padding-top:18px}
 .ev-person h3{font-size:22px;font-weight:400;margin:14px 0 2px}
 .ev-person .aff{font-size:13.5px;color:var(--dim)}
+.ev-person h3 small{display:block;font:400 13px/1.6 var(--num);letter-spacing:.04em;color:var(--dim)}
+.ev-portrait{display:block;width:128px;max-width:100%;height:auto;margin:14px 0}
+.ev-portrait+p{font-size:14px;line-height:1.85}
 .ev-person p+p{margin-top:12px;font-size:14px;line-height:1.85}
 .ev-end{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:clamp(72px,9vw,128px);padding:clamp(28px,4vw,48px);background:var(--soft)}
 .ev-end p{font-size:17px;line-height:1.8}
