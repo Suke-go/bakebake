@@ -671,7 +671,7 @@ EVENT_TALKS = [
 EVENT_SPEAKERS = [
     ("姜 錫正", "醍醐寺霊宝館", "第一部", "第一部をご担当いただきます。醍醐寺の文化財とそのデジタル化の現場に携わっておられるお立場から、お話しいただきます。", ""),
     ("山田 奨治", "国際日本文化研究センター", "第二部", "第二部をご担当いただきます。国際日本文化研究センターで、情報学と人文学のあいだを行き来する研究に取り組んでこられ、「怪異・妖怪伝承データベース」の制作にも携わってこられました。", ""),
-    ("原島 博", "東京大学名誉教授", "第三部", "情報理論や信号処理を基礎に、人と人とのコミュニケーションを支える技術を研究してきました。顔の表情や印象を探る「顔学」を提唱し、1995年に日本顔学会を設立しました。東京大学では文理を横断する大学院情報学環の創設に携わり、2011年6月からは毎月「原島塾（HC塾）」で講演を続けています。", "assets/hiroshi-harashima.png"),
+    ("原島 博", "東京大学名誉教授", "第三部", '情報理論や信号処理を基礎に、人と人とのコミュニケーションを支える技術を研究してきました。顔の表情や印象を探る「顔学」を提唱し、1995年に日本顔学会を設立しました。東京大学では文理を横断する大学院情報学環の創設に携わり、2011年6月からは毎月「原島塾（HC塾）」で講演を<span class="ev-phrase">続けています。</span>', "assets/hiroshi-harashima.png"),
 ]
 EVENT_MEMBERS = [
     ("清水 紘輔（代表）", ["筑波大学 情報学群 情報メディア創成学類"], ["バーチャルリアリティ", "数理モデリング"]),
@@ -752,16 +752,16 @@ def page_event():
     <div class="ev-hero">
       <div class="ev-head">
         <div class="tags"><span class="lab">Symposium</span></div>
-        <h1>文化的<wbr>デジタル<wbr>アーカイブ<wbr>活用<wbr>シンポジウム</h1>
+        <h1>文化的<wbr>デジタルアーカイブ<wbr>活用シンポジウム</h1>
         <p class="ev-en" lang="en">Symposium on the Use of Cultural Digital Archives</p>
-        <p class="ev-tag">アーカイブを作り、残し、使う<br>― これまでとこれから</p>
+        <p class="ev-tag">アーカイブを作り、残し、使う <span>― これまでとこれから</span></p>
       </div>
       <p class="ev-date"><time datetime="2027-03-13"><span class="y">2027</span><span class="d">3.13</span><span class="w">SAT</span></time><span class="tm">10:00 – 16:35</span></p>
     </div>
     <dl class="ev-facts">
-      <div><dt>会場</dt><dd>筑波大学 東京キャンパス文京校舎<br>（茗荷谷）</dd></div>
+      <div><dt>会場</dt><dd>筑波大学 東京キャンパス文京校舎（茗荷谷）</dd></div>
       <div><dt>受付・懇親会</dt><dd>受付 9:30〜<br>懇親会 16:45〜（東京都内）</dd></div>
-      <div><dt>参加</dt><dd>対面開催・参加無料<br>事前申込制（50名程度）</dd></div>
+      <div><dt>参加</dt><dd>対面開催・参加無料・事前申込制（50名程度）</dd></div>
       <div><dt>主催・後援</dt><dd>主催：日本財団HUMAIプログラム Giant Step（GS03）研究グループ<br>後援：日本財団HUMAIプログラム</dd></div>
     </dl>
     <p class="ev-cta">{cta}</p>
