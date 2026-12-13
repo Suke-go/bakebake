@@ -41,16 +41,16 @@ E.update(title="Project BAKEBAKE",
 LINK = {"Kosuke Shimizu": "https://ksk432.com", "Hiroki Ichikura": "https://x.com/icchy_yakumo", "Mirai Hoshikawa": "https://miraihoshikawa.github.io/"}
 PHOTO = {"Kosuke Shimizu": "m_shimizu.jpg", "Hiroki Ichikura": "m_ichikura.jpg", "Riri Ikebe": "m_ikebe.jpg", "Mirai Hoshikawa": "m_hoshikawa.jpg"}
 J["groups"] = [("Members", "メンバー", [
-    ("Kosuke Shimizu", "清水 紘輔", "妖怪生成装置の実装・実験設計", "筑波大学 情報学群 情報メディア創成学類"),
-    ("Hiroki Ichikura", "一倉 弘毅", "アーカイブマップの構築", "個人事業主（日置市地域おこし協力隊）"),
-    ("Riri Ikebe", "池辺 莉々", "文献調査", "日本女子大学 文学部 史学科"),
-    ("Mirai Hoshikawa", "干川 未来", "XR コンテンツの開発", "筑波大学大学院 知能機能システム学位プログラム"),
+    ("Kosuke Shimizu", "清水 紘輔", "HCI / バーチャルリアリティ / 数理モデリング", "筑波大学 情報学群 情報メディア創成学類", "ヒューマン・コンピュータ・インタラクションを中心に、音響・触覚による知覚拡張、人間拡張の研究に取り組む。"),
+    ("Hiroki Ichikura", "一倉 弘毅", "インタラクティブコンテンツ / ロボティクス", "個人事業主（日置市地域おこし協力隊）", "ロボティクスや生体情報を活用したシステム開発を専門とする。生体情報を用いた生活支援システムの研究に加え、XR やインタラクティブ表現、映像・音響・照明を統合したライブ演出システムなど、多様な技術を用いた体験の設計・制作に取り組む。"),
+    ("Riri Ikebe", "池辺 莉々", "文献史料学 / デジタルアーカイブ", "日本女子大学 文学部 歴史文化学科", "歴史学・モノ資料学を専門とし、刀剣を中心とした文化財の調査・復元に取り組む。失われた刀剣の来歴や復元資料の価値を探究するとともに、モノと人の間に生まれる意味や物語、文化の継承に関心を持つ。準デジタルアーキビスト。"),
+    ("Mirai Hoshikawa", "干川 未来", "フィールドワーク / 3 次元空間構成", "筑波大学大学院 知能機能システム学位プログラム", "XR や三次元空間技術を中心に、音響表現やフィールドワークを組み合わせた研究・制作に取り組む。実空間の記録とデジタル空間での再構成を通じて、場所の持つ文化的・感覚的な情報を捉え直すことに関心を持つ。"),
 ])]
 E["groups"] = [("Members", "", [
-    ("Kosuke Shimizu", "清水 紘輔", "Apparatus implementation and experiment design", "College of Media Arts, Science and Technology, University of Tsukuba"),
-    ("Hiroki Ichikura", "一倉 弘毅", "Archive map construction", "Independent (Hioki City community revitalization cooperator)"),
-    ("Riri Ikebe", "池辺 莉々", "Literature research", "Department of History, Faculty of Humanities, Japan Women's University"),
-    ("Mirai Hoshikawa", "干川 未来", "XR content development", "Degree Programs in Systems and Information Engineering, Intelligent and Mechanical Interaction Systems, University of Tsukuba"),
+    ("Kosuke Shimizu", "清水 紘輔", "HCI / Virtual Reality / Mathematical Modeling", "College of Media Arts, Science and Technology, University of Tsukuba", "Works on human-computer interaction, with a focus on perceptual and human augmentation through sound and touch."),
+    ("Hiroki Ichikura", "一倉 弘毅", "Interactive Content / Robotics", "Independent (Hioki City community revitalization cooperator)", "Specializes in system development using robotics and biosignals. Alongside research on daily-life support systems using biosignals, designs and produces experiences with a wide range of technologies, including XR, interactive media, and live performance systems that integrate video, sound, and lighting."),
+    ("Riri Ikebe", "池辺 莉々", "Historical Documents / Digital Archives", "Department of History and Culture, Faculty of Letters, Japan Women's University", "Specializes in history and material culture studies, surveying and restoring cultural properties with a focus on Japanese swords. Explores the provenance of lost swords and the value of reconstructions, and is interested in the meanings and stories that arise between objects and people, and in how culture is passed on. Associate Digital Archivist."),
+    ("Mirai Hoshikawa", "干川 未来", "Fieldwork / 3D Spatial Composition", "Degree Programs in Systems and Information Engineering, Intelligent and Mechanical Interaction Systems, University of Tsukuba", "Works on research and creative projects centered on XR and 3D spatial technologies, combined with sound design and fieldwork. Interested in rethinking the cultural and sensory information that places hold, by recording real spaces and reconstructing them digitally."),
 ])]
 
 # ------------------------------------------------------------ works (year, image, tags, title en, title ja, body)
@@ -72,8 +72,9 @@ J["works"] = [
     ("","subspace.png", ["Archive Analysis", "Retrieval"], "Related-Yōkai Search", "関連妖怪検索",
      "基盤モデルの凍結埋め込みに対して、メタデータに基づくコントラスト学習を後付けで適用し、妖怪資料間の類似性を「話題」「地域」「現象」の複数軸に分解して扱う。単一の類似度では捉えにくい関係を軸ごとに見ることができ、展示では利用者が関心に応じて関連妖怪を探索できる。妖怪生成装置の検索段階もこの上で動く。",
      None, None),
-    ("","xr_front.jpg", ["XR"], "XR Folklore Experience", "XR 伝承体験システム",
-     "伝承の場面を XR で体験するシステム。怪異が語られた土地の古地図の上に伝承の映像を重ね、暗がりの中で気配を感じ取ることで伝承を身体的に学ぶ。会場では投影と VR ヘッドセット（Meta Quest 3）の両方で体験できる。\n\n"
+    ("","xr_front.jpg", ["XR"], "Bakebake XR", "Bakebake XR",
+     "日本各地に残る妖怪の伝承を、多感覚の刺激を通じて身体で追体験する XR 作品。体験者は土地を選び、そこにまつわる怪異・妖怪の伝承を、伝承の舞台を 3D で再構成した空間の中で体験する。立体音響に合わせて空気砲の風を首すじに届け、何かに触れられたような、ぞわっとする感覚を生み出す。場面をつくるときには、もとの文献の記述と食い違わないかを確かめながら、身体の感覚をどう表すかを設計している。IEEE VR 2027 の XR Gallery に採択された。\n\n"
+     "最初のプロトタイプは、伝承の場面を XR で体験するシステムとして制作した。怪異が語られた土地の古地図の上に伝承の映像を重ね、暗がりの中で気配を感じ取ることで伝承を身体的に学ぶ。会場では投影と VR ヘッドセット（Meta Quest 3）の両方で体験できる。\n\n"
      "最初の題材は、東京・赤坂の紀伊國坂に伝わる「むじな」。夜道で泣く女に声をかけると顔のないのっぺらぼうだった――という、小泉八雲『怪談』にも収められた話である。妖怪生成装置、妖怪マップと合わせて TSUKUBA CONNÉCT、TOKYO NODE XR HACKATHON、XR Meetup Aichi、XR Kaigi で展示した。",
      ("xr_dome.jpg", "古地図の上に投影された「妖怪×都市」"), ("aHgcSVWnUmc", "XR 伝承体験システムの映像プロトタイプ")),
     ("2026", "hyakki.jpg", ["Archive Analysis", "Game"], "Hyakki Yagyō", "百鬼夜行",
@@ -99,8 +100,9 @@ E["works"] = [
     ("","subspace.png", ["Archive Analysis", "Retrieval"], "Related-Yōkai Search", "関連妖怪検索",
      "Metadata-based contrastive learning is applied post hoc to frozen foundation-model embeddings so that similarity between records can be decomposed into topic, region, and phenomenon axes. Relations that a single similarity score obscures can be inspected axis by axis, and exhibition visitors can explore related yōkai according to their interest. The retrieval stage of the apparatus runs on the same basis.",
      None, None),
-    ("","xr_front.jpg", ["XR"], "XR Folklore Experience", "XR 伝承体験システム",
-     "A system for experiencing scenes from folklore in XR. Imagery of a tale is layered onto old maps of the place where it was told, so that the visitor learns the tale bodily by sensing a presence in the dark. At venues it is shown both as a projection and through a VR headset (Meta Quest 3).\n\n"
+    ("","xr_front.jpg", ["XR"], "Bakebake XR", "Bakebake XR",
+     "An XR work in which visitors relive yōkai folklore from across Japan through multisensory stimulation. Visitors choose a place and experience the yōkai stories told there inside a 3D reconstruction of the setting. Puffs of air from air cannons reach the back of the neck in time with spatial audio, creating the shiver of being touched by something unseen. Each scene is designed by checking it against the original written records while working out how to express bodily sensations. Selected for the IEEE VR 2027 XR Gallery.\n\n"
+     "The first prototype was a system for experiencing scenes from folklore in XR. Imagery of a tale is layered onto old maps of the place where it was told, so that the visitor learns the tale bodily by sensing a presence in the dark. At venues it is shown both as a projection and through a VR headset (Meta Quest 3).\n\n"
      "The first subject is the “Mujina” of Kii-no-kuni-zaka in Akasaka, Tokyo — the tale, also told by Lafcadio Hearn in Kwaidan, of a traveller who speaks to a weeping woman on a night road and finds she has no face. Exhibited together with the apparatus and the yōkai map at TSUKUBA CONNÉCT, TOKYO NODE XR HACKATHON, XR Meetup Aichi, and XR Kaigi.",
      ("xr_dome.jpg", "“Yōkai × City” projected over an old map"), ("aHgcSVWnUmc", "XR folklore experience prototype")),
     ("2026", "hyakki.jpg", ["Archive Analysis", "Game"], "Hyakki Yagyō", "百鬼夜行",
@@ -182,20 +184,34 @@ E["articles"] = [("note", "2026/02/22", "Exhibiting at YOKAI EXPO 2026 (Japanese
 
 # ------------------------------------------------------------ about page text
 J["about_sections"] = [
-    ("Concept", "妖怪伝承を二つの方向から扱う",
-     "ひとつは、怪異・妖怪伝承データベースに収められた 3 万 5 千件超の記録を計算論的な観点から分析し、伝承の分布や偏り、類型を読み直すこと。地名の抽出と地理的な支持範囲の表現、妖怪種と地域の偏りや出典集中の診断、資料間の関連を話題・地域・現象の複数軸に分けた検索を行う。もうひとつは、現代の人が自分の悩みや違和感を外に出して眺めるためのインターフェースとして妖怪を用い、体験から名前と図像を生成する装置を作って展示すること。来場者が語った経験を伝承データベースと照合し、名前・語り・図像の候補を提案して、来場者が選び、直し、あるいは棄却する。結果は感熱紙に印字して持ち帰る。"),
+    ("Why Yōkai", "妖怪を知ることは、人を知ること",
+     "人々は昔から、それまでの知識では説明できない不思議な出来事を、妖怪という存在のしわざとして理解し、名前をつけ、語り伝えることで共同体の知識として分かち合ってきた。妖怪は人の心を映してつくられたものであり、妖怪を知ることは、人と社会を知ることでもある。昔の人々の不安や暮らしと、今を生きる私たちの不安や暮らしは、どのようにつながっているのか。Project BAKEBAKE は、妖怪を手がかりにこの問いを考えている。"),
+    ("Concept", "妖怪伝承を三つの方向から扱う",
+     "一つめは、伝承を解析すること。国際日本文化研究センターの「怪異・妖怪伝承データベース」に収められた 3 万 5 千件を超える記録を計算論的に分析し、伝承の分布や偏り、類型を読み直す。地名や「川辺」「道」「家」といった場所の手がかりから伝承の位置をおおまかに特定し、妖怪マップや百鬼夜行として公開している。<br><br>"
+     "二つめは、今の体験を妖怪として分かち合うこと。うまく言葉にできない違和感や不思議な体験を入力すると、似た伝承の記録を手がかりに、名前と物語、姿をもつ妖怪をつくる妖怪生成装置を制作し、展示している。<br><br>"
+     "三つめは、怪異を体験し、確かめること。江戸の写し絵や歌舞伎の舞台仕掛けのように、人々は怪異を観客に体験させる技術を育ててきた。私たちは立体音響や空気砲による触覚、XR を、その現代の表現手段として位置づけ、伝承の場面を身体で追体験できる Bakebake XR を制作している。"),
+    ("Next", "これからの予定",
+     "妖怪EXPO 2027 に参加します。"),
 ]
 E["about_sections"] = [
-    ("Concept", "Two directions of work on yōkai folklore",
-     "One is computational analysis of the more than 35,000 records of the Database of Folktales of Mysterious Phenomena and Yōkai, re-reading the distribution, biases, and types of transmitted tales: place-name extraction and representation of geographic support, diagnosis of biases in yōkai type by region and concentration of sources, and search along separate axes of topic, region, and phenomenon. The other is to use yōkai as an interface through which people today can externalize and look at their own worries and unease, building and exhibiting an apparatus that generates a name and an image from a personal account. A visitor's account is matched against the archive, candidate names, narratives, and images are proposed, and the visitor accepts, edits, or rejects them. The result is printed on thermal paper and taken home."),
+    ("Why Yōkai", "To know yōkai is to know people",
+     "For centuries, people in Japan have made sense of strange events that their knowledge could not explain by attributing them to yōkai, naming them, and passing the stories on as knowledge shared by the community. Yōkai were made by people projecting their minds onto the world, so to know yōkai is also to know people and their societies. How do the worries and lives of people in the past relate to our own today? Project BAKEBAKE explores this question through yōkai."),
+    ("Concept", "Three directions of work on yōkai folklore",
+     "The first is analyzing folklore. We computationally analyze the more than 35,000 records of the Database of Folktales of Mysterious Phenomena and Yōkai at the International Research Center for Japanese Studies, re-reading the distribution, biases, and types of the stories. From place names and clues such as riversides, roads, and houses, we roughly locate where each story belongs, and share the results as the yōkai map and Hyakki Yagyō.<br><br>"
+     "The second is sharing today's experiences as yōkai. We build and exhibit the yōkai-generating apparatus: describe an unease or strange experience that is hard to put into words, and it draws on similar folklore records to create a yōkai with a name, a story, and a form.<br><br>"
+     "The third is experiencing and testing the uncanny. Like the magic-lantern shows of Edo and the stage machinery of kabuki, people have long developed techniques for letting audiences experience the uncanny. We treat spatial audio, air-pulse haptics, and XR as present-day means of that practice, and are making Bakebake XR, in which visitors relive scenes from folklore with their bodies."),
+    ("Next", "Upcoming",
+     "We will take part in YOKAI EXPO 2027."),
 ]
 J["research_groups"] = [
     ("Archive Analysis", "アーカイブ分析", "伝承データの計算論的解析", "地理的支持の表現、偏りの診断、多軸の関連検索。妖怪マップと関連妖怪検索。"),
     ("Generative Apparatus", "生成装置", "悩みを外在化するインターフェースとしての妖怪", "体験から名前・語り・図像を生成し、感熱紙に印字して手渡す装置。展示と調査。"),
+    ("Embodied Experience", "体験・検証", "怪異を体験し、確かめる", "立体音響と空気砲による触覚の増幅、伝承の舞台を再構成した XR 体験。Bakebake XR。"),
 ]
 E["research_groups"] = [
     ("Archive Analysis", "", "Computational analysis of folklore records", "Geospatial support representation, bias diagnosis, multi-axis related-record search. The yōkai map and related-yōkai search."),
     ("Generative Apparatus", "", "Yōkai as an interface for externalizing worries", "An apparatus that generates a name, narrative, and image from an account, prints it on thermal paper, and hands it over. Exhibition and survey."),
+    ("Embodied Experience", "", "Experiencing and testing the uncanny", "Amplifying touch with spatial audio and air pulses, and XR experiences that reconstruct the settings of folklore. Bakebake XR.")
 ]
 
 
@@ -329,7 +345,7 @@ def page_index(lang):
                f'<div class="marquee-set" aria-hidden="true">{cards.replace("<a class=", "<a tabindex=-1 class=")}</div>'
                f'</div></div>{PICK_JS}')
     mem = "".join(f'<li>{img(assets, PHOTO[en], en, "face")}<div><b>{en}{plink(en)}</b><span class="ja">{ja}</span><span>{role}</span><span class="aff">{aff}</span></div></li>'
-                  for en, ja, role, aff in t["groups"][0][2])
+                  for en, ja, role, aff, *_ in t["groups"][0][2])
     body = f"""
 <section class="hero">
   <div class="photo" aria-hidden="true"><img src="{assets}assets/venue.jpg" alt=""><span class="grain"></span></div>
@@ -398,7 +414,7 @@ def page_team(lang):
     t = T[lang]; assets = "../" if lang == "en" else ""
     out = []
     for en, ja, members in t["groups"]:
-        cards = "".join(f'<li>{img(assets, PHOTO[n], n, "face")}<b>{n}{plink(n)}</b><span class="ja">{j}</span><span>{r}</span><span class="aff">{a}</span></li>' for n, j, r, a in members)
+        cards = "".join(f'<li>{img(assets, PHOTO[m[0]], m[0], "face")}<b>{m[0]}{plink(m[0])}</b><span class="ja">{m[1]}</span><span>{m[2]}</span><span class="aff">{m[3]}</span>{"<p class=bio>"+m[4]+"</p>" if len(m) > 4 else ""}</li>' for m in members)
         out.append(f'<section class="blk"><h2>{en}{" <small>"+ja+"</small>" if ja else ""}</h2><ul class="team">{cards}</ul></section>')
     body = f'<section class="page"><div class="wrap"><h1>Team</h1>{"".join(out)}</div></section>'
     return shell(lang, "team", body, "")
@@ -416,6 +432,15 @@ def page_works(lang):
     return shell(lang, "works", body, "")
 
 
+WORK_CLIPS = {
+    "apparatus": [("clip-apparatus-records", ("体験に近い伝承の記録を探す", "Finding folklore records close to an experience")),
+                  ("clip-apparatus-generate", ("体験から妖怪の姿が生まれる", "A yōkai takes form from an experience"))],
+    "xr": [("clip-xr-soma", ("伝承の舞台を再構成した XR 空間", "An XR space reconstructed from the settings of folklore")),
+           ("clip-xr-air-cannon", ("空気砲で首すじに「ぞわっ」とする感覚を届ける", "An air cannon sends a shiver down the back of the neck"))],
+    "hyakki": [("clip-hyakki-parade", ("地図の上に集まる妖怪たち", "Yōkai gathering on the map"))],
+}
+
+
 def page_work_detail(lang, i):
     t = T[lang]; root = "../"; assets = root + ("../" if lang == "en" else "")
     year, image, tags, ten, tja, text, strip, video = t["works"][i]
@@ -427,7 +452,14 @@ def page_work_detail(lang, i):
     tg = "".join(f'<span class="tag">{x}</span>' for x in tags)
     paragraphs = ''.join(f'<p>{paragraph}</p>' for paragraph in text.split('\n\n'))
     links = ''
+    clips = WORK_CLIPS.get(WORK_SLUGS[i], [])
+    if clips:
+        media += '<div class="clips">' + ''.join(f'<figure><video src="{assets}assets/{c}.mp4" poster="{assets}assets/{c}.jpg" autoplay muted loop playsinline preload="metadata"></video><figcaption>{cap[0] if lang == "ja" else cap[1]}</figcaption></figure>' for c, cap in clips) + '</div>'
     if WORK_SLUGS[i] == 'apparatus':
+        finding = ('展示からは、名前や姿を与えることで、言葉になっていなかった不安や不思議な体験を、眺めて人と分かち合えるものとして外に出せることが見えてきた。また、不思議なものの居場所が、自然や外の超自然的な存在から、仕事や制度、心の中の重圧へと移っていく例も見られた。（SIGGRAPH Asia 2026 Art Papers）'
+                   if lang == 'ja' else
+                   'Our exhibitions showed that giving a name and a form lets people bring an unspoken unease or strange experience out into the world, where it can be looked at and shared. We also saw the source of the uncanny shift from nature and supernatural beings outside us toward work, institutions, and inner pressures. (SIGGRAPH Asia 2026 Art Papers)')
+        paragraphs += f'<p>{finding}</p>'
         note_label = '制作の背景と仕組みをnoteで読む' if lang == 'ja' else 'Read about the ideas and design on note (Japanese)'
         links = f'<p><a class="u" href="https://note.com/galileonics/n/nb37f8924070f" target="_blank" rel="noopener">{note_label}</a></p>' + apparatus_trial(lang)
     if WORK_SLUGS[i] == 'map':

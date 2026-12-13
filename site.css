@@ -359,3 +359,12 @@ footer{border-top:1px solid var(--hair);padding:48px 0 64px;font-size:13px;color
 .ev-map iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--hair);filter:grayscale(1) contrast(1.05);transition:filter .3s}
 .ev-map iframe:hover{filter:none}
 @media(max-width:560px){.ev-map iframe{aspect-ratio:4/3}}
+
+/* ---------- work clips, team bios ---------- */
+.clips{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:var(--text);margin:0 0 28px}
+.clips figure{margin:0}
+.clips video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#111}
+.clips figcaption{font-size:13px;color:var(--dim);margin-top:6px}
+.clips figure:only-child{grid-column:1/-1}
+@media(max-width:640px){.clips{grid-template-columns:1fr}}
+.team .bio{font-size:13px;line-height:1.8;color:var(--dim);margin:10px 0 0}
