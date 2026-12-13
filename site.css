@@ -368,3 +368,9 @@ footer{border-top:1px solid var(--hair);padding:48px 0 64px;font-size:13px;color
 .clips figure:only-child{grid-column:1/-1}
 @media(max-width:640px){.clips{grid-template-columns:1fr}}
 .team .bio{font-size:13px;line-height:1.8;color:var(--dim);margin:10px 0 0}
+.blk figure.slide{max-width:var(--text);margin:24px 0 0}
+.blk figure.slide img{width:100%;height:auto;display:block}
+.blk figure.slide figcaption,.clips.three figcaption{font-size:13px;color:var(--dim);margin-top:6px}
+.clips.three{grid-template-columns:repeat(3,1fr);margin-top:24px}
+.clips.three a:hover figcaption{color:var(--red)}
+@media(max-width:640px){.clips.three{grid-template-columns:1fr}}

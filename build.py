@@ -192,8 +192,8 @@ J["about_sections"] = [
      "一つめは、伝承を解析すること。国際日本文化研究センターの「怪異・妖怪伝承データベース」に収められた 3 万 5 千件を超える記録を計算論的に分析し、伝承の分布や偏り、類型を読み直す。地名や「川辺」「道」「家」といった場所の手がかりから伝承の位置をおおまかに特定し、妖怪マップや百鬼夜行として公開している。<br><br>"
      "二つめは、今の体験を妖怪として分かち合うこと。うまく言葉にできない違和感や不思議な体験を入力すると、似た伝承の記録を手がかりに、名前と物語、姿をもつ妖怪をつくる妖怪生成装置を制作し、展示している。<br><br>"
      "三つめは、怪異を体験し、確かめること。江戸の写し絵や歌舞伎の舞台仕掛けのように、人々は怪異を観客に体験させる技術を育ててきた。私たちは立体音響や空気砲による触覚、XR を、その現代の表現手段として位置づけ、伝承の場面を身体で追体験できる Bakebake XR を制作している。"),
-    ("Next", "これからの予定",
-     "妖怪EXPO 2027 に参加します。"),
+    ("Living Archive", "生きたアーカイブとしての伝承",
+     "伝承は、記録として保存されてきただけではない。人々は不思議な出来事に出会うたびに名前と姿を与え、語り直し、新しい妖怪を生み出してきた。私たちは伝承を、保存された記録であると同時に、今も新しいものを生み出しうる媒体、つまり生きたアーカイブとして捉えている。これまでの展示では、来場者とともに 150 体を超える妖怪が生まれた。記録を手がかりに、伝承の営みを今あらためて実践するとき、何をつくり、何に気をつけるべきか。その問いを、展示と研究を通じて考え続けている。"),
 ]
 E["about_sections"] = [
     ("Why Yōkai", "To know yōkai is to know people",
@@ -202,8 +202,8 @@ E["about_sections"] = [
      "The first is analyzing folklore. We computationally analyze the more than 35,000 records of the Database of Folktales of Mysterious Phenomena and Yōkai at the International Research Center for Japanese Studies, re-reading the distribution, biases, and types of the stories. From place names and clues such as riversides, roads, and houses, we roughly locate where each story belongs, and share the results as the yōkai map and Hyakki Yagyō.<br><br>"
      "The second is sharing today's experiences as yōkai. We build and exhibit the yōkai-generating apparatus: describe an unease or strange experience that is hard to put into words, and it draws on similar folklore records to create a yōkai with a name, a story, and a form.<br><br>"
      "The third is experiencing and testing the uncanny. Like the magic-lantern shows of Edo and the stage machinery of kabuki, people have long developed techniques for letting audiences experience the uncanny. We treat spatial audio, air-pulse haptics, and XR as present-day means of that practice, and are making Bakebake XR, in which visitors relive scenes from folklore with their bodies."),
-    ("Next", "Upcoming",
-     "We will take part in YOKAI EXPO 2027."),
+    ("Living Archive", "Folklore as a living archive",
+     "Folklore has not only been preserved as records. Each time people met something strange, they gave it a name and a form, retold it, and brought new yōkai into being. We see folklore both as a preserved record and as a medium that can still generate something new: a living archive. Visitors to our exhibitions have created more than 150 yōkai with us. When we enact the practice of folklore again today, guided by its records, what should we make, and what should we be careful about? We keep asking this through our exhibitions and research."),
 ]
 J["research_groups"] = [
     ("Archive Analysis", "アーカイブ分析", "伝承データの計算論的解析", "地理的支持の表現、偏りの診断、多軸の関連検索。妖怪マップと関連妖怪検索。"),
@@ -391,9 +391,34 @@ def page_index(lang):
     return shell(lang, "index", body, root, home=True)
 
 
+ABOUT_SLIDES = {
+    "Why Yōkai": [("about-what-is-yokai.jpg", "不思議な体験の「種」に、名前と姿が与えられて妖怪になる（SIGGRAPH Asia 2026 の発表スライドより）",
+                   "A seed of the strange meets a supernatural phenomenon and is given a name and a form (from our SIGGRAPH Asia 2026 talk)")],
+    "Concept": [("about-three-directions.jpg", "三つの方向の研究が、妖怪を通じて人を理解するという問いを囲む",
+                 "Three directions of work surround one question: understanding people through yōkai")],
+    "Living Archive": [("about-living-archive.jpg", "記録としての伝承と、新しいものを生み出す媒体としての伝承",
+                        "Folklore as an archive, and folklore as a generative medium"),
+                       ("about-generations.jpg", "展示で生まれた 150 体を超える妖怪",
+                        "More than 150 yōkai created at our exhibitions")],
+}
+ABOUT_CLIPS = [("clip-hyakki-parade", "解析する", "Analyze", "works/hyakki.html"),
+               ("clip-apparatus-generate", "分かち合う", "Share", "works/apparatus.html"),
+               ("clip-xr-air-cannon", "体験する", "Experience", "works/xr.html")]
+
+
+def about_media(lang, assets, key):
+    out = "".join(f'<figure class="slide">{img(assets, f, c[0] if lang == "ja" else c[1])}<figcaption>{c[0] if lang == "ja" else c[1]}</figcaption></figure>'
+                  for f, *c in ((x[0], x[1], x[2]) for x in ABOUT_SLIDES.get(key, [])))
+    if key == "Concept":
+        out += '<div class="clips three">' + "".join(
+            f'<a href="{h}"><figure><video src="{assets}assets/{c}.mp4" poster="{assets}assets/{c}.jpg" autoplay muted loop playsinline preload="metadata"></video><figcaption>{ja if lang == "ja" else en}</figcaption></figure></a>'
+            for c, ja, en, h in ABOUT_CLIPS) + '</div>'
+    return out
+
+
 def page_about(lang):
     t = T[lang]; assets = "../" if lang == "en" else ""
-    secs = "".join(f'<section class="blk"><span class="lab">{k}</span><h2>{h}</h2><p>{p}</p></section>' for k, h, p in t["about_sections"])
+    secs = "".join(f'<section class="blk"><span class="lab">{k}</span><h2>{h}</h2><p>{p}</p>{about_media(lang, assets, k)}</section>' for k, h, p in t["about_sections"])
     groups = "".join(f'<li><b>{en}</b>{"<span class=ja>"+ja+"</span>" if ja else ""}<span class="sub">{sub}</span><p>{p}</p><a class="u" href="team.html">{t["more"]}</a></li>' for en, ja, sub, p in t["research_groups"])
     body = f"""
 <section class="page">
