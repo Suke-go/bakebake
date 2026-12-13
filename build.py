@@ -268,9 +268,11 @@ def shell(lang, page, body, root, home=False, title=None, description=None, lang
 <header class="top{' over' if home else ''}">
   <div class="wrap bar">
     <a class="brand" href="{root}index.html"><img class="mark" src="{assets}assets/bakebake-logo.png" alt="" width="80" height="80">Project BAKEBAKE</a>
-    <nav>{nav}{langs}</nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="Menu"><span></span></button>
+    <nav id="gnav">{nav}{langs}</nav>
   </div>
 </header>
+<script>(function(){{var h=document.querySelector('.top'),b=h&&h.querySelector('.menu-btn');if(!b)return;b.addEventListener('click',function(){{var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)}});}})();</script>
 {body}
 <footer>
   <div class="wrap">

@@ -20,9 +20,11 @@
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="../index.html"><img class="mark" src="../../assets/bakebake-logo.png" alt="" width="80" height="80">Project BAKEBAKE</a>
-    <nav><a href="../about.html">About</a><a href="../team.html">Team</a><a href="../works.html">Works</a><a href="../activities.html" class=on>Activities</a><a href="../publications.html">Publications</a><a href="../articles.html">Articles</a><a href="../contact.html">Contact</a><span class="langs"><a href="../../activities/jsda-11th-2026-report.html" class="">JP</a><a href="../activities/jsda-11th-2026-report.html" class="cur">EN</a></span></nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="Menu"><span></span></button>
+    <nav id="gnav"><a href="../about.html">About</a><a href="../team.html">Team</a><a href="../works.html">Works</a><a href="../activities.html" class=on>Activities</a><a href="../publications.html">Publications</a><a href="../articles.html">Articles</a><a href="../contact.html">Contact</a><span class="langs"><a href="../../activities/jsda-11th-2026-report.html" class="">JP</a><a href="../activities/jsda-11th-2026-report.html" class="cur">EN</a></span></nav>
   </div>
 </header>
+<script>(function(){var h=document.querySelector('.top'),b=h&&h.querySelector('.menu-btn');if(!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)});})();</script>
 
 <section class="page detail">
   <div class="wrap">
