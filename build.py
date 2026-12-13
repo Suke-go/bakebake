@@ -335,9 +335,7 @@ def page_index(lang):
     t = T[lang]; root = ""; assets = "../" if lang == "en" else ""
     w = t["works"]; a = t["acts"]
     pick = [card(root, assets, a[k][0], a[k][1], a[k][2], a[k][3], f"activities/{ACT_SLUGS[k]}.html") for k in range(len(a))]
-    pick[2:2] = [card(root, assets, "Publication", "2026.12", "contemporary.jpg", t["pubs"][0][1][0][1], "publications.html"),
-                 card(root, assets, "Work", w[0][0], w[0][1], work_title(lang, w[0]), f"works/{WORK_SLUGS[0]}.html"),
-                 card(root, assets, "Work", w[1][0], w[1][1], work_title(lang, w[1]), f"works/{WORK_SLUGS[1]}.html")]
+    pick[2:2] = [card(root, assets, "Publication", "2026.12", "contemporary.jpg", t["pubs"][0][1][0][1], "publications.html")]
     cards = "".join(pick)
     prev, nxt = ('前へ', '次へ') if lang == 'ja' else ('Previous', 'Next')
     pick_nav = (f'<div class="pick-nav"><button type="button" data-step="-1" aria-label="{prev}">←</button>'
